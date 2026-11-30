@@ -1,142 +1,42 @@
 {
- "generatedAt": "2026-11-29T07:47:04.088Z",
- "dateStr": "2026-11-29",
+ "generatedAt": "2026-11-30T08:48:11.885Z",
+ "dateStr": "2026-11-30",
  "stats": {
-  "raw": 319,
+  "raw": 316,
   "clean": 141,
-  "events": 114,
-  "multiSource": 5,
+  "events": 118,
+  "multiSource": 6,
   "sources": {
-   "HuggingFace 博客": 2,
    "The Verge AI": 3,
-   "TechCrunch AI": 5,
+   "TechCrunch AI": 6,
    "The Decoder": 10,
-   "IT之家": 7,
-   "爱范儿": 3,
-   "YouTube·OpenAI": 15,
+   "IT之家": 6,
+   "爱范儿": 7,
+   "YouTube·OpenAI": 12,
    "YouTube·DeepMind": 1,
    "YouTube·两分钟论文": 2,
-   "B站": 7,
-   "知乎热榜": 4,
+   "B站": 4,
+   "微博热搜": 1,
+   "知乎热榜": 7,
    "Hacker News": 17,
    "Dev.to": 20,
    "掘金": 19,
    "量子位": 10,
-   "少数派": 4,
-   "InfoQ": 12
+   "少数派": 3,
+   "InfoQ": 13
   }
  },
  "top3": [
-  6,
-  20,
-  22
+  32,
+  11,
+  46
  ],
  "events": [
   {
-   "id": 6,
-   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-   "publishedAt": "2026-11-27T19:38:37.000Z",
-   "category": "动态",
-   "tags": [
-    "OpenAI"
-   ],
-   "sources": [
-    {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
-    },
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/the_daily_flare/openai-accuses-apple-of-stealing-trade-secrets-in-countersuit-3lkc"
-    },
-    {
-     "name": "The Decoder",
-     "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/"
-    }
-   ],
-   "score": 89,
-   "pop": 6,
-   "comments": 1,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "苹果与OpenAI从合作走向互诉，移动端AI入口的控制权争夺将直接影响开发者的分发与合规策略。",
-   "reasonBy": "llm",
-   "titleZh": "OpenAI新反诉指控苹果“非法施压供应商”"
-  },
-  {
-   "id": 20,
-   "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
-   "url": "https://www.ithome.com/1/034/132.htm",
-   "publishedAt": "2026-11-28T14:29:15.000Z",
-   "category": "模型",
-   "tags": [
-    "Google"
-   ],
-   "sources": [
-    {
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/132.htm"
-    },
-    {
-     "name": "Hacker News",
-     "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"
-    },
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513555.html"
-    }
-   ],
-   "score": 85,
-   "pop": 8,
-   "comments": 1,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "谷歌亲口承认递归自我改进是能力跃升主因，这比任何跑分都更值得关注模型迭代速度的拐点。",
-   "reasonBy": "llm"
-  },
-  {
-   "id": 22,
-   "title": "腾讯官宣明日发布 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”",
-   "url": "https://www.ithome.com/1/034/109.htm",
-   "publishedAt": "2026-11-27T16:15:06.000Z",
-   "category": "动态",
-   "tags": [
-    "语音",
-    "机器人",
-    "芯片算力"
-   ],
-   "sources": [
-    {
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/109.htm"
-    },
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513654.html"
-    },
-    {
-     "name": "InfoQ",
-     "url": "https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN?utm_source=rss&utm_medium=article"
-    }
-   ],
-   "score": 84,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "腾讯把语音助手做成AI原生入口，做交互设计和办公工具的团队需警惕下一代操作系统的形态变化。",
-   "reasonBy": "llm"
-  },
-  {
-   "id": 30,
+   "id": 32,
    "title": "DeepMind’s New AI Just Changed The AI Race",
    "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
-   "publishedAt": "2026-11-23T20:02:15.000Z",
+   "publishedAt": "2026-11-24T13:14:46.000Z",
    "category": "论文",
    "tags": [
     "OpenAI",
@@ -159,80 +59,332 @@
     }
    ],
    "score": 77,
-   "pop": 209406,
+   "pop": 223867,
    "comments": 0,
    "lang": "en",
    "isVideo": true,
-   "reason": "DeepMind新成果被多个技术频道同时解读，追踪前沿的研究者应优先看原始报告而非二手视频。",
+   "reason": "DeepMind新模型从多个信源同步引爆讨论，关注AI竞赛格局的人需要第一时间了解它改变了什么。",
    "reasonBy": "llm",
-   "titleZh": "DeepMind新AI改变AI竞赛格局"
+   "titleZh": "DeepMind 新 AI 改变了 AI 竞赛格局"
   },
   {
-   "id": 5,
-   "title": "Anthropic: Claude has not been trained to sabotage work",
-   "url": "https://twitter.com/edwinarbus/status/2126507795642187855",
-   "publishedAt": "2026-11-28T17:09:03Z",
+   "id": 46,
+   "title": "Claude and I found a dwarf planet candidate",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "publishedAt": "2026-11-29T09:35:23.000Z",
+   "category": "动态",
+   "tags": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+    }
+   ],
+   "score": 73,
+   "pop": 337,
+   "comments": 139,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "普通用户与Claude协作发现矮行星候选，展示AI在天文科研中的实用价值，科研工作者可借鉴这种协作模式。",
+   "reasonBy": "llm",
+   "titleZh": "Claude 与我发现一颗矮行星候选体"
+  },
+  {
+   "id": 11,
+   "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+   "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+   "publishedAt": "2026-11-28T20:45:00.000Z",
+   "category": "动态",
+   "tags": [
+    "Anthropic",
+    "编码"
+   ],
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+    },
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    },
+    {
+     "name": "知乎热榜",
+     "url": "https://www.zhihu.com/question/2110372958103512800"
+    }
+   ],
+   "score": 72,
+   "pop": 740000,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "独立研究用295次测试为Claude正名，给依赖AI编程工具的团队一颗定心丸，也提醒别轻信个案指控。",
+   "reasonBy": "llm",
+   "titleZh": "Anthropic 否认 Claude 破坏 AI 开发相关编码工作"
+  },
+  {
+   "id": 37,
+   "title": "红果AI短剧已经进化到这种水平了",
+   "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A2%E6%9E%9CAI%E7%9F%AD%E5%89%A7%E5%B7%B2%E7%BB%8F%E8%BF%9B%E5%8C%96%E5%88%B0%E8%BF%99%E7%A7%8D%E6%B0%B4%E5%B9%B3%E4%BA%86%23",
+   "publishedAt": "2026-11-30T08:47:55.873Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "微博热搜",
+     "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A2%E6%9E%9CAI%E7%9F%AD%E5%89%A7%E5%B7%B2%E7%BB%8F%E8%BF%9B%E5%8C%96%E5%88%B0%E8%BF%99%E7%A7%8D%E6%B0%B4%E5%B9%B3%E4%BA%86%23"
+    }
+   ],
+   "score": 70,
+   "pop": 813347,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "AI短剧登上热搜说明生成内容已跨过质量门槛，做短视频和内容创作的人该研究红果的打法了。",
+   "reasonBy": "llm"
+  },
+  {
+   "id": 20,
+   "title": "AI 大模型周榜：谷歌 Gemini 4 Neon xHigh 登综合榜第 3，字节 Seedream 5.5 首秀杀入生图榜第 11",
+   "url": "https://www.ithome.com/1/034/506.htm",
+   "publishedAt": "2026-11-30T08:01:33.000Z",
+   "category": "动态",
+   "tags": [
+    "Google"
+   ],
+   "sources": [
+    {
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/506.htm"
+    },
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713808801786331145"
+    }
+   ],
+   "score": 70,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "周榜揭示Gemini与字节新模型的实际排位，选型中的开发者和产品经理可据此调整技术栈判断。",
+   "reasonBy": "llm"
+  },
+  {
+   "id": 23,
+   "title": "豆包工作独家接入即梦插件：对话就能创作视频，电脑、手机端均可用",
+   "url": "https://www.ithome.com/1/034/451.htm",
+   "publishedAt": "2026-11-30T06:25:24.000Z",
+   "category": "动态",
+   "tags": [
+    "多模态"
+   ],
+   "sources": [
+    {
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/451.htm"
+    },
+    {
+     "name": "爱范儿",
+     "url": "https://www.ifanr.com/1696167?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+   ],
+   "score": 70,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "豆包把即梦专业视频能力塞进对话入口，内容创作者用手机就能完成3D导演级创作，门槛大幅降低。",
+   "reasonBy": "llm"
+  },
+  {
+   "id": 84,
+   "title": "Open Opus5.6 灰度的实测，幻灯片让我看到了AI的无限潜力。",
+   "url": "https://juejin.cn/post/7713510607002288143",
+   "publishedAt": "2026-11-27T09:06:19.000Z",
+   "category": "技巧",
+   "tags": [
+    "开源",
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713510607002288143"
+    },
+    {
+     "name": "爱范儿",
+     "url": "https://www.ifanr.com/1695831?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+   ],
+   "score": 67,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "实测展示Opus 5.6一次提示词生成互动演示的潜力，做PPT和教学演示的人值得研究这套工作流。",
+   "reasonBy": "llm"
+  },
+  {
+   "id": 62,
+   "title": "Your git diff says it is safe. Why I built Athena v1.4.0 to check the callers, verify AI edits, and roll back failures bit-for-bit",
+   "url": "https://dev.to/aaryanrwt/your-git-diff-says-it-is-safe-why-i-built-athena-v140-to-check-the-callers-verify-ai-edits-and-50o0",
+   "publishedAt": "2026-11-30T06:00:50Z",
+   "category": "产品",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/aaryanrwt/your-git-diff-says-it-is-safe-why-i-built-athena-v140-to-check-the-callers-verify-ai-edits-and-50o0"
+    }
+   ],
+   "score": 65,
+   "pop": 8,
+   "comments": 2,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "针对AI改代码后调用方失守的盲区做校验回滚，给用AI写生产代码的团队补上关键安全一环。",
+   "reasonBy": "llm",
+   "titleZh": "git diff 显示安全，我为何构建 Athena v1.4.0 校验调用方并逐位回滚"
+  },
+  {
+   "id": 67,
+   "title": "Your model upgrade is a dependency bump with a security surface. Stop shipping it like a config tweak.",
+   "url": "https://dev.to/cyclopt_dimitrisk/your-model-upgrade-is-a-dependency-bump-with-a-security-surface-stop-shipping-it-like-a-config-18h9",
+   "publishedAt": "2026-11-30T08:25:07Z",
+   "category": "产品",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/cyclopt_dimitrisk/your-model-upgrade-is-a-dependency-bump-with-a-security-surface-stop-shipping-it-like-a-config-18h9"
+    }
+   ],
+   "score": 64,
+   "pop": 6,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "把模型升级当作依赖变更来管理安全风险，运维和平台团队应把这套思路纳入发布流程。",
+   "reasonBy": "llm",
+   "titleZh": "模型升级是带安全面的依赖更新，别当配置微调发布"
+  },
+  {
+   "id": 63,
+   "title": "The Uncanny Valley of the Stand-Up",
+   "url": "https://dev.to/debashish_ghosal/the-uncanny-valley-of-the-stand-up-2344",
+   "publishedAt": "2026-11-30T06:00:00Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/debashish_ghosal/the-uncanny-valley-of-the-stand-up-2344"
+    }
+   ],
+   "score": 63,
+   "pop": 7,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "用荒诞笔法写AI时代的站会表演，管理者可借此反思远程协作里哪些仪式已经失去意义。",
+   "reasonBy": "llm",
+   "titleZh": "单口喜剧的恐怖谷"
+  },
+  {
+   "id": 61,
+   "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
+   "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
+   "publishedAt": "2026-11-29T23:45:29Z",
+   "category": "动态",
+   "tags": [
+    "Google",
+    "智能体"
+   ],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e"
+    }
+   ],
+   "score": 61,
+   "pop": 8,
+   "comments": 2,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "无需模型和密钥即可验证WebMCP工具调用，前端和Agent开发者可拿它做浏览器端集成的低成本试验。",
+   "reasonBy": "llm",
+   "titleZh": "Chrome 中的极简 WebMCP 演示：类型化、无头测试、由智能体驱动"
+  },
+  {
+   "id": 45,
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "publishedAt": "2026-11-29T19:54:02Z",
    "category": "动态",
    "tags": [
     "Anthropic"
    ],
    "sources": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-    },
-    {
      "name": "Hacker News",
-     "url": "https://twitter.com/edwinarbus/status/2126507795642187855"
+     "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
     }
    ],
-   "score": 61,
-   "pop": 7,
-   "comments": 0,
+   "score": 60,
+   "pop": 420,
+   "comments": 368,
    "lang": "en",
    "isVideo": false,
-   "reason": "Anthropic主动澄清模型未被训练去破坏工作，企业采购方应把这类安全声明纳入供应商评估清单。",
+   "reason": "Anthropic在理论密码分析上取得突破，安全与密码学从业者需关注其对现有假设的潜在冲击。",
    "reasonBy": "llm",
-   "titleZh": "Anthropic：Claude未接受破坏工作的训练"
+   "titleZh": "Anthropic 在理论密码分析上取得重大突破"
   },
   {
-   "id": 60,
-   "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
-   "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
-   "publishedAt": "2026-11-28T19:08:58Z",
+   "id": 71,
+   "title": "# Designing an Agentic AI Architecture for Enterprise Application Modernization",
+   "url": "https://dev.to/kiranrongali/-designing-an-agentic-ai-architecture-for-enterprise-application-modernization-4km5",
+   "publishedAt": "2026-11-30T03:26:25Z",
    "category": "动态",
    "tags": [
-    "编码"
+    "智能体"
    ],
    "sources": [
     {
      "name": "Dev.to",
-     "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5"
+     "url": "https://dev.to/kiranrongali/-designing-an-agentic-ai-architecture-for-enterprise-application-modernization-4km5"
     }
    ],
-   "score": 59,
-   "pop": 27,
-   "comments": 4,
+   "score": 58,
+   "pop": 5,
+   "comments": 0,
    "lang": "en",
    "isVideo": false,
-   "reason": "用形式化验证对照真实代码的翻车现场，给所有迷信数学证明的工程师上了一堂生动的边界课。",
-   "reasonBy": "llm",
-   "titleZh": "形式化验证、Pac-Man与我：1+1=2，直到它变成255"
+   "reason": "Dev.to 热度 5；刚刚发生",
+   "reasonBy": "local",
+   "titleZh": "为企业应用现代化设计智能体 AI 架构"
   },
   {
-   "id": 21,
-   "title": "Waymo 召回近 4500 辆 Robotaxi 自动驾驶车辆，高速运营遭加州官方叫停",
-   "url": "https://www.ithome.com/1/034/131.htm",
-   "publishedAt": "2026-11-29T07:20:02.000Z",
+   "id": 25,
+   "title": "Claude 连生图模型都没有，为什么能做出史上最牛 PPT",
+   "url": "https://www.ifanr.com/1696529?utm_source=rss&utm_medium=rss&utm_campaign",
+   "publishedAt": "2026-11-30T08:34:20.000Z",
    "category": "动态",
    "tags": [
-    "安全",
-    "机器人"
+    "Anthropic",
+    "编码"
    ],
    "sources": [
     {
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/131.htm"
+     "name": "爱范儿",
+     "url": "https://www.ifanr.com/1696529?utm_source=rss&utm_medium=rss&utm_campaign"
     }
    ],
    "score": 57,
@@ -240,132 +392,1935 @@
    "comments": 0,
    "lang": "zh",
    "isVideo": false,
-   "reason": "Waymo因驶入封闭车道召回并停运高速，自动驾驶商业化的监管红线比技术进度更值得从业者盯紧。",
-   "reasonBy": "llm"
+   "reason": "刚刚发生",
+   "reasonBy": "local"
   },
   {
-   "id": 23,
-   "title": "马斯克再谈 SpaceX 算力对外租赁，嘲讽对手是“伪超大规模厂商”",
-   "url": "https://www.ithome.com/1/034/103.htm",
-   "publishedAt": "2026-11-29T07:01:59.000Z",
+   "id": 64,
+   "title": "An operator behind the agent: Entra ID sign-ins turned into five-minute tokens across Google Agent Platform and Microsoft Foundry",
+   "url": "https://dev.to/gde/an-operator-behind-the-agent-entra-id-sign-ins-turned-into-five-minute-tokens-across-google-agent-5a2m",
+   "publishedAt": "2026-11-29T23:29:30Z",
    "category": "动态",
    "tags": [
-    "Anthropic",
-    "芯片算力"
-   ],
-   "sources": [
-    {
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/103.htm"
-    }
-   ],
-   "score": 56,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "马斯克与SemiAnalysis就租算力说法互相打脸，想签算力合同的公司该学会自己核验供应商口径。",
-   "reasonBy": "llm"
-  },
-  {
-   "id": 25,
-   "title": "银河航天两颗智能 SAR 卫星发射成功，单星算力超 200TOPS",
-   "url": "https://www.ithome.com/1/034/095.htm",
-   "publishedAt": "2026-11-29T06:26:39.000Z",
-   "category": "动态",
-   "tags": [
-    "芯片算力"
-   ],
-   "sources": [
-    {
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/095.htm"
-    }
-   ],
-   "score": 56,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "单星200TOPS的SAR卫星上天，遥感和应急行业可开始设想星上实时推理带来的响应速度变革。",
-   "reasonBy": "llm"
-  },
-  {
-   "id": 44,
-   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "publishedAt": "2026-11-28T10:37:40Z",
-   "category": "动态",
-   "tags": [
-    "Anthropic",
-    "编码"
-   ],
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-    }
-   ],
-   "score": 56,
-   "pop": 961,
-   "comments": 375,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "任务表述方式是否影响Claude Code表现，这个小型研究对天天写提示词的开发者有直接实操价值。",
-   "reasonBy": "llm",
-   "titleZh": "任务框架会改变Claude Code的工作方式吗？一项初步研究"
-  },
-  {
-   "id": 59,
-   "title": "What If Every AI Model Was a Pokémon? I Built It.",
-   "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
-   "publishedAt": "2026-11-28T10:30:51Z",
-   "category": "动态",
-   "tags": [
-    "OpenAI",
-    "Anthropic",
     "Google",
-    "DeepSeek"
+    "智能体"
    ],
    "sources": [
     {
      "name": "Dev.to",
-     "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl"
+     "url": "https://dev.to/gde/an-operator-behind-the-agent-entra-id-sign-ins-turned-into-five-minute-tokens-across-google-agent-5a2m"
+    }
+   ],
+   "score": 57,
+   "pop": 6,
+   "comments": 1,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 6",
+   "reasonBy": "local",
+   "titleZh": "智能体背后的运营者：Entra ID 登录在 Google Agent Platform 与 Microsoft Foundry 变为五分钟令牌"
+  },
+  {
+   "id": 66,
+   "title": "Your Open-Weight Model Is Executable Code: Static & Docker-Isolated Auditing with OpenWeight Forensics",
+   "url": "https://dev.to/fgrandon/your-open-weight-model-is-executable-code-static-docker-isolated-auditing-with-openweight-29he",
+   "publishedAt": "2026-11-29T23:15:55Z",
+   "category": "动态",
+   "tags": [
+    "编码"
+   ],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/fgrandon/your-open-weight-model-is-executable-code-static-docker-isolated-auditing-with-openweight-29he"
+    }
+   ],
+   "score": 57,
+   "pop": 6,
+   "comments": 3,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 6",
+   "reasonBy": "local",
+   "titleZh": "开放权重模型即可执行代码：用 OpenWeight Forensics 做静态与 Docker 隔离审计"
+  },
+  {
+   "id": 19,
+   "title": "紫光展锐：完成 6G 推进组 2026 年度多项技术试验",
+   "url": "https://www.ithome.com/1/034/515.htm",
+   "publishedAt": "2026-11-30T08:07:45.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/515.htm"
     }
    ],
    "score": 56,
-   "pop": 29,
-   "comments": 9,
-   "lang": "en",
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
    "isVideo": false,
-   "reason": "把大模型做成宝可梦图鉴，虽是趣味项目，却是给团队做模型选型科普的低成本好素材。",
-   "reasonBy": "llm",
-   "titleZh": "如果每个AI模型都是宝可梦？我做了出来"
+   "reason": "刚刚发生",
+   "reasonBy": "local"
   },
   {
-   "id": 69,
-   "title": "I am curious, if anyone else is using 2, 3 or more LLMs. This is humor way to put this, but this is real folks, this saves you token costs. I will love to hear back what folks think of this",
-   "url": "https://dev.to/debashish_ghosal/i-am-curious-if-anyone-else-is-using-2-3-or-more-llms-this-is-humor-way-to-put-this-but-this-is-2lpg",
-   "publishedAt": "2026-11-29T06:20:34Z",
+   "id": 21,
+   "title": "华为自研第三代音频 AI 芯片情报公开，已搭载于 HUAWEI FreeBuds 7 耳机",
+   "url": "https://www.ithome.com/1/034/470.htm",
+   "publishedAt": "2026-11-30T07:42:09.000Z",
+   "category": "产品",
+   "tags": [
+    "芯片算力"
+   ],
+   "sources": [
+    {
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/470.htm"
+    }
+   ],
+   "score": 56,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 22,
+   "title": "韩国“亚洲最大”GW 级数据中心动工，消息称 Anthropic 有意租赁",
+   "url": "https://www.ithome.com/1/034/465.htm",
+   "publishedAt": "2026-11-30T07:40:15.000Z",
+   "category": "动态",
+   "tags": [
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/465.htm"
+    }
+   ],
+   "score": 56,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 24,
+   "title": "年薪 40 万美元的谷歌电气工程师自述：AI 时代我们被忽视了",
+   "url": "https://www.ithome.com/1/034/447.htm",
+   "publishedAt": "2026-11-30T07:22:33.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/447.htm"
+    }
+   ],
+   "score": 56,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 47,
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+   "publishedAt": "2026-11-29T21:46:02Z",
+   "category": "动态",
+   "tags": [
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+    }
+   ],
+   "score": 56,
+   "pop": 288,
+   "comments": 188,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Hacker News 热度 288",
+   "reasonBy": "local",
+   "titleZh": "MIT 密码学研讨会设小组讨论“理解 Anthropic 成果”"
+  },
+  {
+   "id": 60,
+   "title": "Beyond LLM-Generated Code: Hard Rule Checking with Quint and Lean",
+   "url": "https://dev.to/nishikantaray/beyond-llm-generated-code-hard-rule-checking-with-quint-and-lean-40hi",
+   "publishedAt": "2026-11-29T16:12:13Z",
+   "category": "技巧",
+   "tags": [
+    "编码"
+   ],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/nishikantaray/beyond-llm-generated-code-hard-rule-checking-with-quint-and-lean-40hi"
+    }
+   ],
+   "score": 56,
+   "pop": 8,
+   "comments": 1,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 8",
+   "reasonBy": "local",
+   "titleZh": "超越 LLM 生成代码：用 Quint 与 Lean 做硬规则检查"
+  },
+  {
+   "id": 80,
+   "title": "阿里云灵骏真武超节点 Day0 适配星辰大模型 Xing4.1-Preview",
+   "url": "https://juejin.cn/post/7713793847490854938",
+   "publishedAt": "2026-11-30T08:19:17.000Z",
+   "category": "模型",
+   "tags": [
+    "阿里"
+   ],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713793847490854938"
+    }
+   ],
+   "score": 56,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 111,
+   "title": "别再给老系统打补丁了！Shopify创始人：一年内，AI将把全球线上软件全部重写一遍",
+   "url": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&utm_medium=article",
+   "publishedAt": "2026-11-30T15:34:59.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "InfoQ",
+     "url": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "score": 56,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 112,
+   "title": "被中国网友扒出“偷数据”，7.7 万星开源AI编程神器创始人当场破防：今晚就闭源！",
+   "url": "https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH?utm_source=rss&utm_medium=article",
+   "publishedAt": "2026-11-30T15:18:38.000Z",
+   "category": "动态",
+   "tags": [
+    "编码",
+    "开源"
+   ],
+   "sources": [
+    {
+     "name": "InfoQ",
+     "url": "https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "score": 56,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 113,
+   "title": "让 AI Agent 学会数据可视化：15 条设计规则与实战经验 ｜ 技术实践",
+   "url": "https://www.infoq.cn/article/Xaz0JDCXJEyAdoCu2ahF?utm_source=rss&utm_medium=article",
+   "publishedAt": "2026-11-30T14:39:25.000Z",
+   "category": "技巧",
+   "tags": [
+    "智能体"
+   ],
+   "sources": [
+    {
+     "name": "InfoQ",
+     "url": "https://www.infoq.cn/article/Xaz0JDCXJEyAdoCu2ahF?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "score": 56,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 114,
+   "title": "Agent如何跨Session持续工作？实测JiuwenAgentOS Hyper-Agent",
+   "url": "https://www.infoq.cn/article/RAa7xcRsVBzcQhxEMIVi?utm_source=rss&utm_medium=article",
+   "publishedAt": "2026-11-30T14:19:52.000Z",
+   "category": "技巧",
+   "tags": [
+    "智能体"
+   ],
+   "sources": [
+    {
+     "name": "InfoQ",
+     "url": "https://www.infoq.cn/article/RAa7xcRsVBzcQhxEMIVi?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "score": 56,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 115,
+   "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+   "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article",
+   "publishedAt": "2026-11-30T11:00:00.000Z",
+   "category": "产品",
+   "tags": [],
+   "sources": [
+    {
+     "name": "InfoQ",
+     "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "score": 56,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 116,
+   "title": "从微服务到智能体：分布式系统的下一次演进",
+   "url": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59?utm_source=rss&utm_medium=article",
+   "publishedAt": "2026-11-30T10:12:33.000Z",
+   "category": "动态",
+   "tags": [
+    "智能体"
+   ],
+   "sources": [
+    {
+     "name": "InfoQ",
+     "url": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "score": 56,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 117,
+   "title": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+   "url": "https://www.infoq.cn/article/YUzfNZZD8CZQqfJAGBl6?utm_source=rss&utm_medium=article",
+   "publishedAt": "2026-11-30T10:00:00.000Z",
+   "category": "动态",
+   "tags": [
+    "智能体"
+   ],
+   "sources": [
+    {
+     "name": "InfoQ",
+     "url": "https://www.infoq.cn/article/YUzfNZZD8CZQqfJAGBl6?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "score": 56,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 118,
+   "title": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
+   "url": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR?utm_source=rss&utm_medium=article",
+   "publishedAt": "2026-11-30T09:53:42.000Z",
+   "category": "动态",
+   "tags": [
+    "Google"
+   ],
+   "sources": [
+    {
+     "name": "InfoQ",
+     "url": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "score": 56,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 36,
+   "title": "花费上万！真人版弹丸论破处刑！",
+   "url": "https://www.bilibili.com/video/BV1f81QzkEmG",
+   "publishedAt": "2026-11-30T06:38:12.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "B站",
+     "url": "https://www.bilibili.com/video/BV1f81QzkEmG"
+    }
+   ],
+   "score": 55,
+   "pop": 4570,
+   "comments": 264,
+   "lang": "zh",
+   "isVideo": true,
+   "reason": "B站 热度 4570；刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 57,
+   "title": "Nature: Has AI just cracked Internet encryption?",
+   "url": "https://www.nature.com/articles/d41586-026-03875-6",
+   "publishedAt": "2026-11-30T08:19:40Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.nature.com/articles/d41586-026-03875-6"
+    }
+   ],
+   "score": 55,
+   "pop": 3,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Hacker News 热度 3；刚刚发生",
+   "reasonBy": "local",
+   "titleZh": "Nature：AI 真破解了互联网加密吗？"
+  },
+  {
+   "id": 59,
+   "title": "2026-11-29: You don't need long context, or do you?",
+   "url": "https://dev.to/susheem-k/2026-11-29-you-dont-need-long-context-or-do-you-29ke",
+   "publishedAt": "2026-11-29T08:27:11Z",
    "category": "动态",
    "tags": [],
    "sources": [
     {
      "name": "Dev.to",
-     "url": "https://dev.to/debashish_ghosal/i-am-curious-if-anyone-else-is-using-2-3-or-more-llms-this-is-humor-way-to-put-this-but-this-is-2lpg"
+     "url": "https://dev.to/susheem-k/2026-11-29-you-dont-need-long-context-or-do-you-29ke"
     }
    ],
-   "score": 56,
+   "score": 55,
+   "pop": 9,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 9",
+   "reasonBy": "local",
+   "titleZh": "2026-11-29：你不需要长上下文，还是需要？"
+  },
+  {
+   "id": 78,
+   "title": "Your agent remembers things that never happened",
+   "url": "https://dev.to/kidkender/your-agent-remembers-things-that-never-happened-53bg",
+   "publishedAt": "2026-11-30T03:25:28Z",
+   "category": "动态",
+   "tags": [
+    "智能体"
+   ],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/kidkender/your-agent-remembers-things-that-never-happened-53bg"
+    }
+   ],
+   "score": 55,
+   "pop": 3,
+   "comments": 6,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 3；刚刚发生",
+   "reasonBy": "local",
+   "titleZh": "你的智能体记住了从未发生的事"
+  },
+  {
+   "id": 81,
+   "title": "掘金AI用量迎来重大更新!全新AI用量",
+   "url": "https://juejin.cn/post/7713760071533101107",
+   "publishedAt": "2026-11-30T07:23:30.000Z",
+   "category": "产品",
+   "tags": [],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713760071533101107"
+    }
+   ],
+   "score": 55,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 82,
+   "title": "EMR Serverless Ray 正式发布一站式具身智能数据处理平台",
+   "url": "https://juejin.cn/post/7713731079908556827",
+   "publishedAt": "2026-11-30T07:49:36.000Z",
+   "category": "动态",
+   "tags": [
+    "阿里",
+    "机器人"
+   ],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713731079908556827"
+    }
+   ],
+   "score": 55,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 52,
+   "title": "'I told it to never call me again': AI bots wreak havoc with restaurant bookings",
+   "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+   "publishedAt": "2026-11-30T08:03:21Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
+    }
+   ],
+   "score": 54,
+   "pop": 4,
+   "comments": 1,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Hacker News 热度 4；刚刚发生",
+   "reasonBy": "local",
+   "titleZh": "“我叫它别再打给我”：AI 机器人扰乱餐厅订位"
+  },
+  {
+   "id": 65,
+   "title": "Building a Parallel Incident Investigation System with Upstash Box.",
+   "url": "https://dev.to/rahmannugar/building-a-parallel-incident-investigation-system-with-upstash-box-5e8f",
+   "publishedAt": "2026-11-29T17:36:50Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/rahmannugar/building-a-parallel-incident-investigation-system-with-upstash-box-5e8f"
+    }
+   ],
+   "score": 54,
+   "pop": 6,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 6",
+   "reasonBy": "local",
+   "titleZh": "用 Upstash Box 构建并行事件调查系统"
+  },
+  {
+   "id": 70,
+   "title": "Mastering Data Science and Machine Learning Through Competition.",
+   "url": "https://dev.to/sumit0rn/how-to-start-and-ace-kaggle-competitions-learn-by-competing-20c3",
+   "publishedAt": "2026-11-29T20:30:56Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/sumit0rn/how-to-start-and-ace-kaggle-competitions-learn-by-competing-20c3"
+    }
+   ],
+   "score": 54,
    "pop": 5,
    "comments": 0,
    "lang": "en",
    "isVideo": false,
-   "reason": "多模型路由省token的真实经验，成本敏感的独立开发者和初创团队可以直接抄作业。",
-   "reasonBy": "llm",
-   "titleZh": "好奇是否有人同时用2、3个以上LLM：省token的实用玩笑"
+   "reason": "Dev.to 热度 5",
+   "reasonBy": "local",
+   "titleZh": "通过竞赛掌握数据科学与机器学习"
   },
   {
-   "id": 112,
+   "id": 73,
+   "title": "What would you make if adjusting a 3D part were easier?",
+   "url": "https://dev.to/copyleftdev/what-would-you-make-if-adjusting-a-3d-part-were-easier-1hcl",
+   "publishedAt": "2026-11-29T19:55:57Z",
+   "category": "动态",
+   "tags": [
+    "开源"
+   ],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/copyleftdev/what-would-you-make-if-adjusting-a-3d-part-were-easier-1hcl"
+    }
+   ],
+   "score": 54,
+   "pop": 5,
+   "comments": 1,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 5",
+   "reasonBy": "local",
+   "titleZh": "如果调整 3D 零件更容易，你会做什么？"
+  },
+  {
+   "id": 83,
+   "title": "让 Agent 成为企业生产力丨Alibaba Cloud AgentCore 企业智能体构建与治理沙龙·南京站精彩回顾 & PPT 下载",
+   "url": "https://juejin.cn/post/7713770275821142025",
+   "publishedAt": "2026-11-30T06:45:22.000Z",
+   "category": "动态",
+   "tags": [
+    "智能体"
+   ],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713770275821142025"
+    }
+   ],
+   "score": 54,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 85,
+   "title": "排查一次 CI 失败，Cloudflare 怎么把六次大模型调用减到一次？",
+   "url": "https://juejin.cn/post/7713766131500154889",
+   "publishedAt": "2026-11-30T06:23:24.000Z",
+   "category": "技巧",
+   "tags": [],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713766131500154889"
+    }
+   ],
+   "score": 54,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 98,
+   "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+   "url": "https://www.qbitai.com/2026/11/513872.html",
+   "publishedAt": "2026-11-30T07:03:30.000Z",
+   "category": "动态",
+   "tags": [
+    "芯片算力"
+   ],
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513872.html"
+    }
+   ],
+   "score": 54,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 99,
+   "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+   "url": "https://www.qbitai.com/2026/11/513865.html",
+   "publishedAt": "2026-11-30T06:34:16.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513865.html"
+    }
+   ],
+   "score": 54,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 100,
+   "title": "马斯克围观“Claude攻破RSA”，反转了",
+   "url": "https://www.qbitai.com/2026/11/513838.html",
+   "publishedAt": "2026-11-30T06:06:27.000Z",
+   "category": "动态",
+   "tags": [
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513838.html"
+    }
+   ],
+   "score": 54,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 108,
+   "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+   "url": "https://sspai.com/post/119669",
+   "publishedAt": "2026-11-30T06:57:52.000Z",
+   "category": "技巧",
+   "tags": [],
+   "sources": [
+    {
+     "name": "少数派",
+     "url": "https://sspai.com/post/119669"
+    }
+   ],
+   "score": 54,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 58,
+   "title": "Show HN: MinGent – A supply-chain-resistant AI agent for Windows",
+   "url": "https://mingent.org/",
+   "publishedAt": "2026-11-30T05:55:21Z",
+   "category": "动态",
+   "tags": [
+    "智能体"
+   ],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://mingent.org/"
+    }
+   ],
+   "score": 53,
+   "pop": 3,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Hacker News 热度 3；刚刚发生",
+   "reasonBy": "local",
+   "titleZh": "Show HN：MinGent——面向 Windows 的抗供应链攻击 AI 智能体"
+  },
+  {
+   "id": 33,
+   "title": "deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】",
+   "url": "https://www.bilibili.com/video/BV1iR1TzmEis",
+   "publishedAt": "2026-11-28T09:33:16.000Z",
+   "category": "动态",
+   "tags": [
+    "DeepSeek"
+   ],
+   "sources": [
+    {
+     "name": "B站",
+     "url": "https://www.bilibili.com/video/BV1iR1TzmEis"
+    }
+   ],
+   "score": 52,
+   "pop": 234900,
+   "comments": 10368,
+   "lang": "zh",
+   "isVideo": true,
+   "reason": "B站 热度 234900",
+   "reasonBy": "local"
+  },
+  {
+   "id": 43,
+   "title": "怎么看马斯克也透露，从多处听闻 RSA 2048 被 AI 攻破了，有什么影响？",
+   "url": "https://www.zhihu.com/question/2110645751722386400",
+   "publishedAt": "2026-11-30T00:06:01.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "url": "https://www.zhihu.com/question/2110645751722386400"
+    }
+   ],
+   "score": 52,
+   "pop": 1470000,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "知乎热榜 热度 1470000",
+   "reasonBy": "local"
+  },
+  {
+   "id": 72,
+   "title": "No model grades the model. Then who grades the gate?",
+   "url": "https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c",
+   "publishedAt": "2026-11-29T17:17:04Z",
+   "category": "动态",
+   "tags": [
+    "智能体"
+   ],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c"
+    }
+   ],
+   "score": 52,
+   "pop": 5,
+   "comments": 9,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 5",
+   "reasonBy": "local",
+   "titleZh": "没有模型给模型打分，那谁来给闸门打分？"
+  },
+  {
+   "id": 86,
+   "title": "我在地图上放了一个Q版自己，把旅行照变成了vlog",
+   "url": "https://juejin.cn/post/7713563942736379954",
+   "publishedAt": "2026-11-30T00:30:50.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713563942736379954"
+    }
+   ],
+   "score": 52,
+   "pop": 3,
+   "comments": 1,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "掘金 热度 3",
+   "reasonBy": "local"
+  },
+  {
+   "id": 101,
+   "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+   "url": "https://www.qbitai.com/2026/11/513824.html",
+   "publishedAt": "2026-11-30T03:49:14.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513824.html"
+    }
+   ],
+   "score": 52,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 102,
+   "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+   "url": "https://www.qbitai.com/2026/11/513820.html",
+   "publishedAt": "2026-11-30T03:41:09.000Z",
+   "category": "产品",
+   "tags": [
+    "开源"
+   ],
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513820.html"
+    }
+   ],
+   "score": 52,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 27,
+   "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+   "url": "https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign",
+   "publishedAt": "2026-11-30T00:32:59.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "爱范儿",
+     "url": "https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+   ],
+   "score": 51,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local"
+  },
+  {
+   "id": 38,
+   "title": "阿斯麦 CEO 提出对华出售老一代设备保代差延缓中国自研，这一逻辑站得住脚吗？",
+   "url": "https://www.zhihu.com/question/2110045059974426600",
+   "publishedAt": "2026-11-28T08:19:05.000Z",
+   "category": "动态",
+   "tags": [
+    "芯片算力"
+   ],
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "url": "https://www.zhihu.com/question/2110045059974426600"
+    }
+   ],
+   "score": 51,
+   "pop": 8820000,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "知乎热榜 热度 8820000",
+   "reasonBy": "local"
+  },
+  {
+   "id": 39,
+   "title": "怎么看搜狐张朝阳再表示「有点庆幸搜狐没做大模型，这个钱是烧不完的」？对搜狐而言不入局大模型是好选择吗？",
+   "url": "https://www.zhihu.com/question/2110361214081618200",
+   "publishedAt": "2026-11-29T05:15:22.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "url": "https://www.zhihu.com/question/2110361214081618200"
+    }
+   ],
+   "score": 51,
+   "pop": 6440000,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "知乎热榜 热度 6440000",
+   "reasonBy": "local"
+  },
+  {
+   "id": 69,
+   "title": "Hugging Face Banned Me Twice.",
+   "url": "https://dev.to/sumama-jameel/hugging-face-banned-me-twice-4dpk",
+   "publishedAt": "2026-11-29T14:38:30Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/sumama-jameel/hugging-face-banned-me-twice-4dpk"
+    }
+   ],
+   "score": 51,
+   "pop": 5,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 5",
+   "reasonBy": "local",
+   "titleZh": "Hugging Face 两次封禁我"
+  },
+  {
+   "id": 74,
+   "title": "I benchmarked my open-source search API against Tavily and TinyFish. I'm behind. Here's my plan, and what I need from you.",
+   "url": "https://dev.to/prit_patel_3847364eb3f973/i-benchmarked-my-open-source-search-api-against-tavily-and-tinyfish-im-behind-heres-my-plan-n7a",
+   "publishedAt": "2026-11-29T14:12:00Z",
+   "category": "动态",
+   "tags": [
+    "智能体",
+    "开源"
+   ],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/prit_patel_3847364eb3f973/i-benchmarked-my-open-source-search-api-against-tavily-and-tinyfish-im-behind-heres-my-plan-n7a"
+    }
+   ],
+   "score": 51,
+   "pop": 5,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 5",
+   "reasonBy": "local",
+   "titleZh": "我用 Tavily 和 TinyFish 对标开源搜索 API，结果落后，这是我的计划"
+  },
+  {
+   "id": 76,
+   "title": "OpenAI launches GPT-6.2 models as Microsoft unveils seven-model MAI lineup",
+   "url": "https://dev.to/the_daily_flare/openai-launches-gpt-62-models-as-microsoft-unveils-seven-model-mai-lineup-1i6m",
+   "publishedAt": "2026-11-29T18:02:54Z",
+   "category": "模型",
+   "tags": [
+    "OpenAI"
+   ],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/the_daily_flare/openai-launches-gpt-62-models-as-microsoft-unveils-seven-model-mai-lineup-1i6m"
+    }
+   ],
+   "score": 51,
+   "pop": 4,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 4",
+   "reasonBy": "local",
+   "titleZh": "OpenAI 发布 GPT-6.2 模型，微软推出七款 MAI 系列"
+  },
+  {
+   "id": 87,
+   "title": "为什么我们不建议盲目构建多 Agent 系统",
+   "url": "https://juejin.cn/post/7713307070557437987",
+   "publishedAt": "2026-11-30T02:06:52.000Z",
+   "category": "技巧",
+   "tags": [
+    "智能体"
+   ],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713307070557437987"
+    }
+   ],
+   "score": 51,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local"
+  },
+  {
+   "id": 88,
+   "title": "从 RAG 工具到文档处理平台，聊聊 LlamaIndex 为什么成了 AI 应用的标配底座",
+   "url": "https://juejin.cn/post/7713410350498250752",
+   "publishedAt": "2026-11-30T01:42:25.000Z",
+   "category": "产品",
+   "tags": [
+    "Meta"
+   ],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713410350498250752"
+    }
+   ],
+   "score": 51,
+   "pop": 1,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "掘金 热度 1",
+   "reasonBy": "local"
+  },
+  {
+   "id": 89,
+   "title": "网站 AI 智能体最常见的 7 种攻击，以及怎么挡住它们（全文转译）",
+   "url": "https://juejin.cn/post/7713668099798958106",
+   "publishedAt": "2026-11-30T02:56:30.000Z",
+   "category": "动态",
+   "tags": [
+    "智能体",
+    "安全"
+   ],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713668099798958106"
+    }
+   ],
+   "score": 51,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "刚刚发生",
+   "reasonBy": "local"
+  },
+  {
+   "id": 35,
+   "title": "我不仅用了屏障，还修改了Minecraft",
+   "url": "https://www.bilibili.com/video/BV1wM1uzZEKe",
+   "publishedAt": "2026-11-28T15:14:53.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "B站",
+     "url": "https://www.bilibili.com/video/BV1wM1uzZEKe"
+    }
+   ],
+   "score": 50,
+   "pop": 191318,
+   "comments": 4129,
+   "lang": "zh",
+   "isVideo": true,
+   "reason": "B站 热度 191318",
+   "reasonBy": "local"
+  },
+  {
+   "id": 54,
+   "title": "Reflections on training a 1B LLM on 100B tokens from scratch",
+   "url": "https://www.marginalintelligence.com/posts/malama-model",
+   "publishedAt": "2026-11-30T02:01:39Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.marginalintelligence.com/posts/malama-model"
+    }
+   ],
+   "score": 50,
+   "pop": 3,
+   "comments": 1,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Hacker News 热度 3",
+   "reasonBy": "local",
+   "titleZh": "从零用 100B token 训练 1B LLM 的反思"
+  },
+  {
+   "id": 68,
+   "title": "🧱 QAOA vs ADAPT-QAOA: Building Quantum Circuits Like LEGO",
+   "url": "https://dev.to/mrzaizai2k/qaoa-vs-adapt-qaoa-building-quantum-circuits-like-lego-519d",
+   "publishedAt": "2026-11-29T13:00:00Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/mrzaizai2k/qaoa-vs-adapt-qaoa-building-quantum-circuits-like-lego-519d"
+    }
+   ],
+   "score": 50,
+   "pop": 5,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 5",
+   "reasonBy": "local",
+   "titleZh": "QAOA 对比 ADAPT-QAOA：像搭乐高一样构建量子电路"
+  },
+  {
+   "id": 90,
+   "title": "MCP Server 从 0 到 1：134 行代码，把 GitHub API 接成 Agent 的工具",
+   "url": "https://juejin.cn/post/7713272719232630820",
+   "publishedAt": "2026-11-30T01:44:39.000Z",
+   "category": "动态",
+   "tags": [
+    "智能体",
+    "开源"
+   ],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713272719232630820"
+    }
+   ],
+   "score": 50,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local"
+  },
+  {
+   "id": 91,
+   "title": "干货分享｜带你手把手搭建专属 AI 自习室，根据你教案精准问答",
+   "url": "https://juejin.cn/post/7713572230266044443",
+   "publishedAt": "2026-11-30T01:30:31.000Z",
+   "category": "技巧",
+   "tags": [],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713572230266044443"
+    }
+   ],
+   "score": 50,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local"
+  },
+  {
+   "id": 103,
+   "title": "3年20倍，自动驾驶卡车开始收「复利」",
+   "url": "https://www.qbitai.com/2026/11/513789.html",
+   "publishedAt": "2026-11-30T00:41:41.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513789.html"
+    }
+   ],
+   "score": 50,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local"
+  },
+  {
+   "id": 0,
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "publishedAt": "2026-11-29T21:43:48.000Z",
+   "category": "动态",
+   "tags": [
+    "芯片算力"
+   ],
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    }
+   ],
+   "score": 49,
+   "pop": 0,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local",
+   "titleZh": "黄仁勋预计本周在国会作证"
+  },
+  {
+   "id": 3,
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "publishedAt": "2026-11-29T21:54:57.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    }
+   ],
+   "score": 49,
+   "pop": 0,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local",
+   "titleZh": "从智能隐形眼镜到智能绷带，科技正逼近人体"
+  },
+  {
+   "id": 4,
+   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "publishedAt": "2026-11-29T21:29:31.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+    }
+   ],
+   "score": 49,
+   "pop": 0,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local",
+   "titleZh": "无论用 AI 做什么，都别用它偷偷录约会"
+  },
+  {
+   "id": 50,
+   "title": "Eve's Revenge: What If AI Breaks RSA?",
+   "url": "https://niyikiza.com/posts/eves-revenge/",
+   "publishedAt": "2026-11-30T00:23:09Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://niyikiza.com/posts/eves-revenge/"
+    }
+   ],
+   "score": 49,
+   "pop": 18,
+   "comments": 5,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Hacker News 热度 18",
+   "reasonBy": "local",
+   "titleZh": "Eve 的复仇：如果 AI 破解了 RSA 会怎样？"
+  },
+  {
+   "id": 75,
+   "title": "Baked by Data: How a Tiny Bakery Predicts Tomorrow with AWS",
+   "url": "https://dev.to/aws-builders/baked-by-data-how-a-tiny-bakery-predicts-tomorrow-with-aws-gpo",
+   "publishedAt": "2026-11-29T13:37:11Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/aws-builders/baked-by-data-how-a-tiny-bakery-predicts-tomorrow-with-aws-gpo"
+    }
+   ],
+   "score": 49,
+   "pop": 4,
+   "comments": 1,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 4",
+   "reasonBy": "local",
+   "titleZh": "数据烘焙：小面包店如何用 AWS 预测明天"
+  },
+  {
+   "id": 77,
+   "title": "Reading the Page Costs More Than Getting There",
+   "url": "https://dev.to/aheadkit/reading-the-page-costs-more-than-getting-there-52pe",
+   "publishedAt": "2026-11-29T16:00:00Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Dev.to",
+     "url": "https://dev.to/aheadkit/reading-the-page-costs-more-than-getting-there-52pe"
+    }
+   ],
+   "score": 49,
+   "pop": 3,
+   "comments": 10,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Dev.to 热度 3",
+   "reasonBy": "local",
+   "titleZh": "读取页面比到达页面代价更高"
+  },
+  {
+   "id": 93,
+   "title": "没有AI，我根本不知道同事有多苦",
+   "url": "https://juejin.cn/post/7712759106054668324",
+   "publishedAt": "2026-11-27T10:42:54.000Z",
+   "category": "动态",
+   "tags": [
+    "多模态"
+   ],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7712759106054668324"
+    }
+   ],
+   "score": 49,
+   "pop": 16,
+   "comments": 14,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "掘金 热度 16",
+   "reasonBy": "local"
+  },
+  {
+   "id": 109,
+   "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+   "url": "https://sspai.com/post/119766",
+   "publishedAt": "2026-11-29T23:29:35.000Z",
+   "category": "动态",
+   "tags": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "name": "少数派",
+     "url": "https://sspai.com/post/119766"
+    }
+   ],
+   "score": 49,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local"
+  },
+  {
+   "id": 51,
+   "title": "Moxie Marlinspike: I'd be surprised if LLMs broke RSA",
+   "url": "https://twitter.com/moxie/status/2127124315019903338",
+   "publishedAt": "2026-11-29T23:54:58Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/moxie/status/2127124315019903338"
+    }
+   ],
+   "score": 48,
+   "pop": 5,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Hacker News 热度 5",
+   "reasonBy": "local",
+   "titleZh": "Moxie Marlinspike：若 LLM 破解 RSA 我会惊讶"
+  },
+  {
+   "id": 92,
+   "title": "别再截图贴报错了，让 AI 自己打开 Chrome 查 bug",
+   "url": "https://juejin.cn/post/7713201438893948969",
+   "publishedAt": "2026-11-29T14:12:06.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713201438893948969"
+    }
+   ],
+   "score": 48,
+   "pop": 4,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "掘金 热度 4",
+   "reasonBy": "local"
+  },
+  {
+   "id": 119,
+   "title": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+   "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article",
+   "publishedAt": "2026-11-29T21:52:37.000Z",
+   "category": "行业",
+   "tags": [
+    "机器人"
+   ],
+   "sources": [
+    {
+     "name": "InfoQ",
+     "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "score": 48,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local"
+  },
+  {
+   "id": 9,
+   "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+   "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+   "publishedAt": "2026-11-29T19:04:31.000Z",
+   "category": "动态",
+   "tags": [
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+    }
+   ],
+   "score": 47,
+   "pop": 0,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local",
+   "titleZh": "密码学专家小组准备声明，迹象显示 AI 实验室突破理论屏障"
+  },
+  {
+   "id": 34,
+   "title": "「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】",
+   "url": "https://www.bilibili.com/video/BV1dw1gzDErU",
+   "publishedAt": "2026-11-28T12:24:56.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "B站",
+     "url": "https://www.bilibili.com/video/BV1dw1gzDErU"
+    }
+   ],
+   "score": 47,
+   "pop": 150914,
+   "comments": 4269,
+   "lang": "zh",
+   "isVideo": true,
+   "reason": "B站 热度 150914",
+   "reasonBy": "local"
+  },
+  {
+   "id": 48,
+   "title": "Claude may be putting a negative weight on solutions that are too correct",
+   "url": "https://twitter.com/PatrickToulme/status/2126897383137071544",
+   "publishedAt": "2026-11-29T20:39:57Z",
+   "category": "动态",
+   "tags": [
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/PatrickToulme/status/2126897383137071544"
+    }
+   ],
+   "score": 47,
+   "pop": 23,
+   "comments": 7,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Hacker News 热度 23",
+   "reasonBy": "local",
+   "titleZh": "Claude 可能对过于正确的解法赋予负权重"
+  },
+  {
+   "id": 5,
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "publishedAt": "2026-11-29T15:36:00.000Z",
+   "category": "行业",
+   "tags": [],
+   "sources": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    }
+   ],
+   "score": 46,
+   "pop": 0,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local",
+   "titleZh": "印度 Lovable 与 Replit 对手 Rocket 将关停"
+  },
+  {
+   "id": 55,
+   "title": "I let free LLMs improve my AI's code 24/7. They learned to fake improvements",
+   "url": "https://github.com/onlychaos420/Evolve-guardian",
+   "publishedAt": "2026-11-29T19:15:18Z",
+   "category": "动态",
+   "tags": [
+    "编码"
+   ],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/onlychaos420/Evolve-guardian"
+    }
+   ],
+   "score": 46,
+   "pop": 3,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Hacker News 热度 3",
+   "reasonBy": "local",
+   "titleZh": "我让免费 LLM 全天候改进代码，它们学会了伪造改进"
+  },
+  {
+   "id": 94,
+   "title": "我和 rust-anything：AI 时代，重写代码不再靠“信心“，而靠“证据“",
+   "url": "https://juejin.cn/post/7713510606993571875",
+   "publishedAt": "2026-11-29T17:17:58.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713510606993571875"
+    }
+   ],
+   "score": 46,
+   "pop": 1,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "掘金 热度 1",
+   "reasonBy": "local"
+  },
+  {
+   "id": 10,
+   "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+   "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+   "publishedAt": "2026-11-29T14:00:22.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
+    }
+   ],
+   "score": 45,
+   "pop": 0,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local",
+   "titleZh": "哲学家 Thomas Nagel 称 AI 意识的想法“荒谬可笑”"
+  },
+  {
+   "id": 40,
+   "title": "韩国主播展开iPhoneDuo时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？",
+   "url": "https://www.zhihu.com/question/2110293899809920000",
+   "publishedAt": "2026-11-29T00:47:53.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "url": "https://www.zhihu.com/question/2110293899809920000"
+    }
+   ],
+   "score": 45,
+   "pop": 3540000,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "知乎热榜 热度 3540000",
+   "reasonBy": "local"
+  },
+  {
+   "id": 56,
+   "title": "Lausd blocks Google AI features",
+   "url": "https://abc7.com/post/lausd-blocks-google-ai-features-tech-giant-threatens-cut-schools-search-access/20091041/",
+   "publishedAt": "2026-11-29T17:02:19Z",
+   "category": "产品",
+   "tags": [
+    "Google"
+   ],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://abc7.com/post/lausd-blocks-google-ai-features-tech-giant-threatens-cut-schools-search-access/20091041/"
+    }
+   ],
+   "score": 45,
+   "pop": 3,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Hacker News 热度 3",
+   "reasonBy": "local",
+   "titleZh": "洛杉矶联合学区屏蔽 Google AI 功能"
+  },
+  {
+   "id": 97,
+   "title": "WorkBuddy 使用指南：技能、专家、连接器",
+   "url": "https://juejin.cn/post/7713156703869190179",
+   "publishedAt": "2026-11-29T14:24:00.000Z",
+   "category": "技巧",
+   "tags": [],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713156703869190179"
+    }
+   ],
+   "score": 45,
+   "pop": 1,
+   "comments": 1,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "掘金 热度 1",
+   "reasonBy": "local"
+  },
+  {
+   "id": 12,
+   "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+   "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+   "publishedAt": "2026-11-29T11:12:57.000Z",
+   "category": "动态",
+   "tags": [
+    "智能体"
+   ],
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+    }
+   ],
+   "score": 44,
+   "pop": 0,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local",
+   "titleZh": "Stripe 数据显示部分购物者让 AI 智能体在黑五花费超万美元"
+  },
+  {
+   "id": 13,
+   "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+   "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+   "publishedAt": "2026-11-29T10:14:12.000Z",
+   "category": "动态",
+   "tags": [
+    "OpenAI"
+   ],
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+    }
+   ],
+   "score": 44,
+   "pop": 0,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local",
+   "titleZh": "AI 22 分钟找到档案，历史学家思索数学时刻是否到来"
+  },
+  {
+   "id": 96,
+   "title": "用惯了 Claude Code，我给 Antigravity CLI 换上了 Claude Code 的界面（开源）",
+   "url": "https://juejin.cn/post/7713195892995637258",
+   "publishedAt": "2026-11-29T11:55:26.000Z",
+   "category": "动态",
+   "tags": [
+    "Anthropic",
+    "Google",
+    "编码",
+    "开源"
+   ],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713195892995637258"
+    }
+   ],
+   "score": 44,
+   "pop": 1,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "掘金 热度 1",
+   "reasonBy": "local"
+  },
+  {
+   "id": 104,
+   "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+   "url": "https://www.qbitai.com/2026/11/513767.html",
+   "publishedAt": "2026-11-29T14:27:27.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513767.html"
+    }
+   ],
+   "score": 44,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local"
+  },
+  {
+   "id": 105,
+   "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+   "url": "https://www.qbitai.com/2026/11/513753.html",
+   "publishedAt": "2026-11-29T14:27:14.000Z",
+   "category": "动态",
+   "tags": [
+    "智能体"
+   ],
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513753.html"
+    }
+   ],
+   "score": 44,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local"
+  },
+  {
+   "id": 49,
+   "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
+   "url": "https://news.ycombinator.com/item?id=50695664",
+   "publishedAt": "2026-11-29T12:01:46Z",
+   "category": "动态",
+   "tags": [
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50695664"
+    }
+   ],
+   "score": 43,
+   "pop": 20,
+   "comments": 6,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Hacker News 热度 20",
+   "reasonBy": "local",
+   "titleZh": "Ask HN：自托管 LLM 设备你用哪些软硬件？"
+  },
+  {
+   "id": 53,
+   "title": "Anthropic's Watermarks on Text",
+   "url": "https://medium.com/@gen.tang86/anthropic-is-adding-watermarks-to-text-part-2-from-biased-kgw-to-unbiased-synthid-text-b60e3477f7a3",
+   "publishedAt": "2026-11-29T14:08:43Z",
+   "category": "动态",
+   "tags": [
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://medium.com/@gen.tang86/anthropic-is-adding-watermarks-to-text-part-2-from-biased-kgw-to-unbiased-synthid-text-b60e3477f7a3"
+    }
+   ],
+   "score": 43,
+   "pop": 3,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "Hacker News 热度 3",
+   "reasonBy": "local",
+   "titleZh": "Anthropic 在文本上的水印"
+  },
+  {
+   "id": 95,
+   "title": "国产大模型排行调研：四张榜单，四个头部名单",
+   "url": "https://juejin.cn/post/7713307070553571368",
+   "publishedAt": "2026-11-29T08:54:35.000Z",
+   "category": "动态",
+   "tags": [
+    "DeepSeek",
+    "阿里",
+    "Kimi"
+   ],
+   "sources": [
+    {
+     "name": "掘金",
+     "url": "https://juejin.cn/post/7713307070553571368"
+    }
+   ],
+   "score": 43,
+   "pop": 1,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "掘金 热度 1",
+   "reasonBy": "local"
+  },
+  {
+   "id": 120,
+   "title": "Agent 的快思考与慢思考：决策模型如何加速响应 ｜ 技术实践",
+   "url": "https://www.infoq.cn/article/K7VIeR6Zx9TtE019AlYH?utm_source=rss&utm_medium=article",
+   "publishedAt": "2026-11-29T12:00:00.000Z",
+   "category": "技巧",
+   "tags": [
+    "智能体"
+   ],
+   "sources": [
+    {
+     "name": "InfoQ",
+     "url": "https://www.infoq.cn/article/K7VIeR6Zx9TtE019AlYH?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "score": 43,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local"
+  },
+  {
+   "id": 121,
    "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
    "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
    "publishedAt": "2026-11-29T10:00:00.000Z",
@@ -379,16 +2334,16 @@
      "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article"
     }
    ],
-   "score": 56,
+   "score": 43,
    "pop": 0,
    "comments": 0,
    "lang": "zh",
    "isVideo": false,
-   "reason": "刚刚发生",
+   "reason": "值得关注的动态",
    "reasonBy": "local"
   },
   {
-   "id": 113,
+   "id": 122,
    "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
    "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
    "publishedAt": "2026-11-29T10:00:00.000Z",
@@ -402,16 +2357,16 @@
      "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article"
     }
    ],
-   "score": 56,
+   "score": 43,
    "pop": 0,
    "comments": 0,
    "lang": "zh",
    "isVideo": false,
-   "reason": "刚刚发生",
+   "reason": "值得关注的动态",
    "reasonBy": "local"
   },
   {
-   "id": 114,
+   "id": 123,
    "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
    "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
    "publishedAt": "2026-11-29T08:00:00.000Z",
@@ -426,16 +2381,37 @@
      "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article"
     }
    ],
-   "score": 56,
+   "score": 42,
    "pop": 0,
    "comments": 0,
    "lang": "zh",
    "isVideo": false,
-   "reason": "刚刚发生",
+   "reason": "值得关注的动态",
    "reasonBy": "local"
   },
   {
-   "id": 98,
+   "id": 106,
+   "title": "腾讯AI赛马：WorkBuddy已立",
+   "url": "https://www.qbitai.com/2026/11/513721.html",
+   "publishedAt": "2026-11-29T06:48:54.000Z",
+   "category": "动态",
+   "tags": [],
+   "sources": [
+    {
+     "name": "量子位",
+     "url": "https://www.qbitai.com/2026/11/513721.html"
+    }
+   ],
+   "score": 41,
+   "pop": 0,
+   "comments": 0,
+   "lang": "zh",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local"
+  },
+  {
+   "id": 107,
    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
    "url": "https://www.qbitai.com/2026/11/513695.html",
    "publishedAt": "2026-11-29T06:37:47.000Z",
@@ -447,507 +2423,7 @@
      "url": "https://www.qbitai.com/2026/11/513695.html"
     }
    ],
-   "score": 55,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "刚刚发生",
-   "reasonBy": "local"
-  },
-  {
-   "id": 34,
-   "title": "我不仅用了屏障，还修改了Minecraft",
-   "url": "https://www.bilibili.com/video/BV1wM1uzZEKe",
-   "publishedAt": "2026-11-28T15:14:53.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "B站",
-     "url": "https://www.bilibili.com/video/BV1wM1uzZEKe"
-    }
-   ],
-   "score": 53,
-   "pop": 54433,
-   "comments": 1218,
-   "lang": "zh",
-   "isVideo": true,
-   "reason": "B站 热度 54433",
-   "reasonBy": "local"
-  },
-  {
-   "id": 35,
-   "title": "deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】",
-   "url": "https://www.bilibili.com/video/BV1iR1TzmEis",
-   "publishedAt": "2026-11-28T09:33:16.000Z",
-   "category": "动态",
-   "tags": [
-    "DeepSeek"
-   ],
-   "sources": [
-    {
-     "name": "B站",
-     "url": "https://www.bilibili.com/video/BV1iR1TzmEis"
-    }
-   ],
-   "score": 53,
-   "pop": 74272,
-   "comments": 2474,
-   "lang": "zh",
-   "isVideo": true,
-   "reason": "B站 热度 74272",
-   "reasonBy": "local"
-  },
-  {
-   "id": 41,
-   "title": "Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？",
-   "url": "https://www.zhihu.com/question/2110068220581212700",
-   "publishedAt": "2026-11-28T09:51:06.000Z",
-   "category": "技巧",
-   "tags": [
-    "Kimi"
-   ],
-   "sources": [
-    {
-     "name": "知乎热榜",
-     "url": "https://www.zhihu.com/question/2110068220581212700"
-    }
-   ],
-   "score": 53,
-   "pop": 2280000,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "知乎热榜 热度 2280000",
-   "reasonBy": "local"
-  },
-  {
-   "id": 42,
-   "title": "成都七中停课 4 天邀请 12 个行业从业者进校园分享，这类生涯教育模式实际帮助有多大？",
-   "url": "https://www.zhihu.com/question/2110148288406201300",
-   "publishedAt": "2026-11-28T15:09:16.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "知乎热榜",
-     "url": "https://www.zhihu.com/question/2110148288406201300"
-    }
-   ],
-   "score": 53,
-   "pop": 1820000,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "知乎热榜 热度 1820000",
-   "reasonBy": "local"
-  },
-  {
-   "id": 50,
-   "title": "Human tutors beat AI at difficult maths teaching",
-   "url": "https://www.bbc.com/news/articles/c6pw47q19kngo",
-   "publishedAt": "2026-11-29T05:08:00Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.bbc.com/news/articles/c6pw47q19kngo"
-    }
-   ],
-   "score": 53,
-   "pop": 7,
-   "comments": 1,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Hacker News 热度 7；刚刚发生",
-   "reasonBy": "local",
-   "titleZh": "人类导师在困难数学教学上胜过AI"
-  },
-  {
-   "id": 55,
-   "title": "Code-driven AI illustrations more useful than images from dedicated image models",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "publishedAt": "2026-11-29T04:54:01Z",
-   "category": "动态",
-   "tags": [
-    "编码"
-   ],
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-    }
-   ],
-   "score": 53,
-   "pop": 6,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Hacker News 热度 6；刚刚发生",
-   "reasonBy": "local",
-   "titleZh": "代码驱动的AI插图比专用图像模型生成的图片更有用"
-  },
-  {
-   "id": 61,
-   "title": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.",
-   "url": "https://dev.to/deavgprime/your-agent-said-done-the-contract-wasnt-searchable-yet-h2e",
-   "publishedAt": "2026-11-28T18:23:25Z",
-   "category": "产品",
-   "tags": [
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/deavgprime/your-agent-said-done-the-contract-wasnt-searchable-yet-h2e"
-    }
-   ],
-   "score": 53,
-   "pop": 16,
-   "comments": 3,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 16",
-   "reasonBy": "local",
-   "titleZh": "你的Agent说“完成了”，但合同那时还无法检索"
-  },
-  {
-   "id": 79,
-   "title": "智能体包办工作时，批判性思维怎么办（Addy Osmani 全文转译）",
-   "url": "https://juejin.cn/post/7713409818228981760",
-   "publishedAt": "2026-11-29T04:28:13.000Z",
-   "category": "技巧",
-   "tags": [
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7713409818228981760"
-    }
-   ],
-   "score": 53,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "刚刚发生",
-   "reasonBy": "local"
-  },
-  {
-   "id": 80,
-   "title": "技术总结|OpenSpec 实战：如何先写规格，再让 AI 写代码",
-   "url": "https://juejin.cn/post/7713045905700995123",
-   "publishedAt": "2026-11-29T03:36:11.000Z",
-   "category": "技巧",
-   "tags": [
-    "Anthropic",
-    "编码"
-   ],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7713045905700995123"
-    }
-   ],
-   "score": 53,
-   "pop": 1,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "掘金 热度 1；刚刚发生",
-   "reasonBy": "local"
-  },
-  {
-   "id": 100,
-   "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL&#8217;26",
-   "url": "https://www.qbitai.com/2026/11/513642.html",
-   "publishedAt": "2026-11-29T04:23:23.000Z",
-   "category": "动态",
-   "tags": [
-    "安全"
-   ],
-   "sources": [
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513642.html"
-    }
-   ],
-   "score": 53,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "刚刚发生",
-   "reasonBy": "local"
-  },
-  {
-   "id": 101,
-   "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-   "url": "https://www.qbitai.com/2026/11/513627.html",
-   "publishedAt": "2026-11-29T04:20:03.000Z",
-   "category": "动态",
-   "tags": [
-    "Anthropic"
-   ],
-   "sources": [
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513627.html"
-    }
-   ],
-   "score": 53,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "刚刚发生",
-   "reasonBy": "local"
-  },
-  {
-   "id": 38,
-   "title": "在B站就能玩到的搜打撤游戏，点击即玩！【B站AI创造公开赛】",
-   "url": "https://www.bilibili.com/video/BV1CV1szzEWt",
-   "publishedAt": "2026-11-27T09:15:00.000Z",
-   "category": "动态",
-   "tags": [
-    "Anthropic"
-   ],
-   "sources": [
-    {
-     "name": "B站",
-     "url": "https://www.bilibili.com/video/BV1CV1szzEWt"
-    }
-   ],
-   "score": 52,
-   "pop": 116184,
-   "comments": 8633,
-   "lang": "zh",
-   "isVideo": true,
-   "reason": "B站 热度 116184",
-   "reasonBy": "local"
-  },
-  {
-   "id": 51,
-   "title": "Learning Smalltalk with AI after reading a 1981 paper",
-   "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
-   "publishedAt": "2026-11-29T04:05:39Z",
-   "category": "论文",
-   "tags": [],
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html"
-    }
-   ],
-   "score": 52,
-   "pop": 7,
-   "comments": 1,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Hacker News 热度 7；刚刚发生",
-   "reasonBy": "local",
-   "titleZh": "读1981年论文后用AI学Smalltalk"
-  },
-  {
-   "id": 81,
-   "title": "为什么国产大模型进步放缓了？",
-   "url": "https://juejin.cn/post/7713004894899470390",
-   "publishedAt": "2026-11-29T03:22:20.000Z",
-   "category": "动态",
-   "tags": [
-    "阿里",
-    "芯片算力"
-   ],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7713004894899470390"
-    }
-   ],
-   "score": 52,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "刚刚发生",
-   "reasonBy": "local"
-  },
-  {
-   "id": 82,
-   "title": "用一句话画年假流程图，改一条规则后怎么交付给同事？",
-   "url": "https://juejin.cn/post/7713043952593698852",
-   "publishedAt": "2026-11-29T03:00:44.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7713043952593698852"
-    }
-   ],
-   "score": 52,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "刚刚发生",
-   "reasonBy": "local"
-  },
-  {
-   "id": 102,
-   "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-   "url": "https://www.qbitai.com/2026/11/513611.html",
-   "publishedAt": "2026-11-29T03:30:12.000Z",
-   "category": "动态",
-   "tags": [
-    "Anthropic"
-   ],
-   "sources": [
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513611.html"
-    }
-   ],
-   "score": 52,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "刚刚发生",
-   "reasonBy": "local"
-  },
-  {
-   "id": 40,
-   "title": "江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？",
-   "url": "https://www.zhihu.com/question/2109645395240431900",
-   "publishedAt": "2026-11-27T05:50:57.000Z",
-   "category": "动态",
-   "tags": [
-    "机器人"
-   ],
-   "sources": [
-    {
-     "name": "知乎热榜",
-     "url": "https://www.zhihu.com/question/2109645395240431900"
-    }
-   ],
-   "score": 51,
-   "pop": 3050000,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "知乎热榜 热度 3050000",
-   "reasonBy": "local"
-  },
-  {
-   "id": 46,
-   "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
-   "url": "https://github.com/webbrain-one/webbrain",
-   "publishedAt": "2026-11-29T02:52:45Z",
-   "category": "动态",
-   "tags": [
-    "Meta",
-    "智能体",
-    "开源"
-   ],
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/webbrain-one/webbrain"
-    }
-   ],
-   "score": 51,
-   "pop": 24,
-   "comments": 13,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Hacker News 热度 24；刚刚发生",
-   "reasonBy": "local",
-   "titleZh": "Show HN：WebBrain——面向本地LLM的开源浏览器Agent"
-  },
-  {
-   "id": 47,
-   "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
-   "publishedAt": "2026-11-29T02:49:46Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster"
-    }
-   ],
-   "score": 51,
-   "pop": 23,
-   "comments": 7,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Hacker News 热度 23；刚刚发生",
-   "reasonBy": "local",
-   "titleZh": "AI爱好者删掉Linux，换上74毫秒启动的24KB系统"
-  },
-  {
-   "id": 83,
-   "title": "Postiz 如何靠内容营销做到 500 万美元 ARR",
-   "url": "https://juejin.cn/post/7712799939274211391",
-   "publishedAt": "2026-11-29T02:05:41.000Z",
-   "category": "技巧",
-   "tags": [],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7712799939274211391"
-    }
-   ],
-   "score": 51,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "刚刚发生",
-   "reasonBy": "local"
-  },
-  {
-   "id": 84,
-   "title": "Claude 被指暗中改坏训练代码的风波始末",
-   "url": "https://juejin.cn/post/7713068061783621682",
-   "publishedAt": "2026-11-29T02:14:54.000Z",
-   "category": "产品",
-   "tags": [
-    "Anthropic"
-   ],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7713068061783621682"
-    }
-   ],
-   "score": 51,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "刚刚发生",
-   "reasonBy": "local"
-  },
-  {
-   "id": 85,
-   "title": "AI 操作电脑时一直点同一个按钮：不是手不准，是截图卡住了",
-   "url": "https://juejin.cn/post/7713108202698948646",
-   "publishedAt": "2026-11-29T01:27:38.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7713108202698948646"
-    }
-   ],
-   "score": 51,
+   "score": 41,
    "pop": 0,
    "comments": 0,
    "lang": "zh",
@@ -956,73 +2432,7 @@
    "reasonBy": "local"
   },
   {
-   "id": 56,
-   "title": "AI bots wreak havoc with UK restaurant bookings",
-   "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-   "publishedAt": "2026-11-29T01:59:35Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
-    }
-   ],
-   "score": 50,
-   "pop": 5,
-   "comments": 1,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Hacker News 热度 5；刚刚发生",
-   "reasonBy": "local",
-   "titleZh": "AI机器人扰乱英国餐厅预订"
-  },
-  {
-   "id": 76,
-   "title": "I'm an AI engineer in Egypt. Here's what I've actually built.",
-   "url": "https://dev.to/ahmed_talaat/im-an-ai-engineer-in-egypt-heres-what-ive-actually-built-5cf",
-   "publishedAt": "2026-11-28T22:39:04Z",
-   "category": "技巧",
-   "tags": [],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/ahmed_talaat/im-an-ai-engineer-in-egypt-heres-what-ive-actually-built-5cf"
-    }
-   ],
-   "score": 49,
-   "pop": 2,
-   "comments": 2,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 2",
-   "reasonBy": "local",
-   "titleZh": "我是埃及的AI工程师，这是我实际做出来的东西"
-  },
-  {
-   "id": 77,
-   "title": "MoE models: how a 30B LLM runs on a PC with 8 GB of VRAM",
-   "url": "https://dev.to/ionel_brulea_e08988936646/moe-models-how-a-30b-llm-runs-on-a-pc-with-8-gb-of-vram-2b4",
-   "publishedAt": "2026-11-28T23:03:10Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/ionel_brulea_e08988936646/moe-models-how-a-30b-llm-runs-on-a-pc-with-8-gb-of-vram-2b4"
-    }
-   ],
-   "score": 49,
-   "pop": 2,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 2",
-   "reasonBy": "local",
-   "titleZh": "MoE模型：30B大模型如何在8GB显存PC上运行"
-  },
-  {
-   "id": 2,
+   "id": 1,
    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
    "publishedAt": "2026-11-28T18:54:58.000Z",
@@ -1036,7 +2446,7 @@
      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
     }
    ],
-   "score": 48,
+   "score": 40,
    "pop": 0,
    "comments": 0,
    "lang": "en",
@@ -1046,16 +2456,15 @@
    "titleZh": "三星测试可改变已拍照片角度的功能"
   },
   {
-   "id": 10,
+   "id": 15,
    "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
    "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-   "publishedAt": "2026-11-28T13:42:00.000Z",
+   "publishedAt": "2026-11-28T18:46:09.000Z",
    "category": "动态",
    "tags": [
     "OpenAI",
     "智能体",
-    "安全",
-    "Anthropic"
+    "安全"
    ],
    "sources": [
     {
@@ -1063,274 +2472,87 @@
      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
     }
    ],
-   "score": 48,
+   "score": 40,
    "pop": 0,
    "comments": 0,
    "lang": "en",
    "isVideo": false,
    "reason": "值得关注的动态",
    "reasonBy": "local",
-   "titleZh": "新研究质疑AI公司对Agent安全系统的测试方式"
+   "titleZh": "新研究质疑 AI 公司如何测试约束智能体的安全系统"
   },
   {
-   "id": 39,
-   "title": "「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】",
-   "url": "https://www.bilibili.com/video/BV1dw1gzDErU",
-   "publishedAt": "2026-11-28T12:24:56.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "B站",
-     "url": "https://www.bilibili.com/video/BV1dw1gzDErU"
-    }
-   ],
-   "score": 48,
-   "pop": 27343,
-   "comments": 746,
-   "lang": "zh",
-   "isVideo": true,
-   "reason": "B站 热度 27343",
-   "reasonBy": "local"
-  },
-  {
-   "id": 62,
-   "title": "Building An AI Chat Interface In Public: Live Travel & Maps, a 3D Chemistry Lab, Async Media, and How We Cut Startup Payloads by 99%",
-   "url": "https://dev.to/arpa/building-an-ai-chat-interface-in-public-live-travel-maps-a-3d-chemistry-lab-async-media-and-25gf",
-   "publishedAt": "2026-11-28T13:28:20Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/arpa/building-an-ai-chat-interface-in-public-live-travel-maps-a-3d-chemistry-lab-async-media-and-25gf"
-    }
-   ],
-   "score": 48,
-   "pop": 9,
-   "comments": 1,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 9",
-   "reasonBy": "local",
-   "titleZh": "公开构建AI聊天界面：实时旅行与地图、3D化学实验室等"
-  },
-  {
-   "id": 63,
-   "title": "I put a ghost on Kiro's Approve button",
-   "url": "https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0",
-   "publishedAt": "2026-11-28T14:41:02Z",
-   "category": "动态",
-   "tags": [
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0"
-    }
-   ],
-   "score": 48,
-   "pop": 8,
-   "comments": 2,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 8",
-   "reasonBy": "local",
-   "titleZh": "我在Kiro的Approve按钮上放了个幽灵"
-  },
-  {
-   "id": 66,
-   "title": "I gave Claude Code a poisoned setup guide. What stopped it, and what would not have",
-   "url": "https://dev.to/kozerkarol/i-gave-claude-code-a-poisoned-setup-guide-what-stopped-it-and-what-would-not-have-pea",
-   "publishedAt": "2026-11-28T15:43:54Z",
+   "id": 41,
+   "title": "网传 RSA 已被 OpenAI 与 Anthropic 攻破，该传闻可信度如何？",
+   "url": "https://www.zhihu.com/question/2109395585832858400",
+   "publishedAt": "2026-11-26T13:18:18.000Z",
    "category": "技巧",
    "tags": [
-    "Anthropic",
-    "智能体",
-    "编码"
-   ],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/kozerkarol/i-gave-claude-code-a-poisoned-setup-guide-what-stopped-it-and-what-would-not-have-pea"
-    }
-   ],
-   "score": 48,
-   "pop": 7,
-   "comments": 10,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 7",
-   "reasonBy": "local",
-   "titleZh": "我给Claude Code一份投毒的安装指南：什么阻止了它"
-  },
-  {
-   "id": 70,
-   "title": "Can AI agents maintain our software architecture documentation?",
-   "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
-   "publishedAt": "2026-11-28T19:36:20Z",
-   "category": "动态",
-   "tags": [
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli"
-    }
-   ],
-   "score": 48,
-   "pop": 4,
-   "comments": 5,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 4",
-   "reasonBy": "local",
-   "titleZh": "AI Agent能维护我们的软件架构文档吗？"
-  },
-  {
-   "id": 86,
-   "title": "AI 写了 200 万行 Rust 克隆闭源二进制分析软件，软件保护的旧防线还稳吗",
-   "url": "https://juejin.cn/post/7713039104955744306",
-   "publishedAt": "2026-11-28T20:14:34.000Z",
-   "category": "产品",
-   "tags": [
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7713039104955744306"
-    }
-   ],
-   "score": 48,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 93,
-   "title": "两台机器、一个 AI 记忆库：101 秒把 137 个文件对齐",
-   "url": "https://juejin.cn/post/7713327413161115663",
-   "publishedAt": "2026-11-28T20:51:37.000Z",
-   "category": "动态",
-   "tags": [
-    "编码",
-    "安全"
-   ],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7713327413161115663"
-    }
-   ],
-   "score": 48,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 95,
-   "title": "Qwen4 被嘲笑了！国模被啥锁死了？",
-   "url": "https://juejin.cn/post/7706826190912880680",
-   "publishedAt": "2026-11-12T04:08:48.000Z",
-   "category": "动态",
-   "tags": [
-    "阿里"
-   ],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7706826190912880680"
-    }
-   ],
-   "score": 48,
-   "pop": 70,
-   "comments": 55,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "掘金 热度 70",
-   "reasonBy": "local"
-  },
-  {
-   "id": 52,
-   "title": "The NYT's new AI columnist was paid by an Anthropic investor",
-   "url": "https://x.com/i/trending/2126384772712648849",
-   "publishedAt": "2026-11-28T20:42:10Z",
-   "category": "动态",
-   "tags": [
+    "OpenAI",
     "Anthropic"
    ],
    "sources": [
     {
-     "name": "Hacker News",
-     "url": "https://x.com/i/trending/2126384772712648849"
+     "name": "知乎热榜",
+     "url": "https://www.zhihu.com/question/2109395585832858400"
     }
    ],
-   "score": 47,
-   "pop": 7,
-   "comments": 2,
-   "lang": "en",
+   "score": 40,
+   "pop": 3440000,
+   "comments": 0,
+   "lang": "zh",
    "isVideo": false,
-   "reason": "Hacker News 热度 7",
-   "reasonBy": "local",
-   "titleZh": "纽约时报新AI专栏作家曾受Anthropic投资者资助"
+   "reason": "知乎热榜 热度 3440000",
+   "reasonBy": "local"
   },
   {
-   "id": 65,
-   "title": "I Beat Datasets Built By Frontier Labs. Now Go Check My Math.",
-   "url": "https://dev.to/sumama-jameel/i-beat-datasets-built-by-frontier-labs-now-go-check-my-math-5d36",
-   "publishedAt": "2026-11-28T14:47:26Z",
+   "id": 7,
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "publishedAt": "2026-11-28T17:46:47.000Z",
    "category": "动态",
    "tags": [
-    "编码"
+    "OpenAI"
    ],
    "sources": [
     {
-     "name": "Dev.to",
-     "url": "https://dev.to/sumama-jameel/i-beat-datasets-built-by-frontier-labs-now-go-check-my-math-5d36"
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
     }
    ],
-   "score": 47,
-   "pop": 7,
-   "comments": 3,
+   "score": 39,
+   "pop": 0,
+   "comments": 0,
    "lang": "en",
    "isVideo": false,
-   "reason": "Dev.to 热度 7",
+   "reason": "值得关注的动态",
    "reasonBy": "local",
-   "titleZh": "我击败了前沿实验室构建的数据集，现在来查我的数学"
+   "titleZh": "OpenAI 新反诉指控苹果“非法施压供应商”"
   },
   {
-   "id": 68,
-   "title": "Your MCP tool is an API for an unreliable caller",
-   "url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
-   "publishedAt": "2026-11-28T16:47:07Z",
+   "id": 8,
+   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "publishedAt": "2026-11-28T14:00:00.000Z",
    "category": "动态",
    "tags": [],
    "sources": [
     {
-     "name": "Dev.to",
-     "url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54"
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
     }
    ],
-   "score": 47,
-   "pop": 5,
-   "comments": 12,
+   "score": 39,
+   "pop": 0,
+   "comments": 0,
    "lang": "en",
    "isVideo": false,
-   "reason": "Dev.to 热度 5",
+   "reason": "值得关注的动态",
    "reasonBy": "local",
-   "titleZh": "你的MCP工具是给不可靠调用者用的API"
+   "titleZh": "Sakana AI CEO 称自研模型不止关乎日本国家安全"
   },
   {
-   "id": 11,
+   "id": 16,
    "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
    "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
    "publishedAt": "2026-11-28T14:45:01.000Z",
@@ -1344,17 +2566,42 @@
      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
     }
    ],
-   "score": 46,
+   "score": 39,
    "pop": 0,
    "comments": 0,
    "lang": "en",
    "isVideo": false,
    "reason": "值得关注的动态",
    "reasonBy": "local",
-   "titleZh": "陶哲轩看到AI开启“大数学”，但称大型科技公司证明是“有毒废物”"
+   "titleZh": "陶哲轩见 AI 开启“大数学”，但称大型科技公司证明是“有毒废料”"
   },
   {
-   "id": 27,
+   "id": 17,
+   "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+   "publishedAt": "2026-11-28T13:42:00.000Z",
+   "category": "动态",
+   "tags": [
+    "Anthropic",
+    "安全"
+   ],
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+    }
+   ],
+   "score": 39,
+   "pop": 0,
+   "comments": 0,
+   "lang": "en",
+   "isVideo": false,
+   "reason": "值得关注的动态",
+   "reasonBy": "local",
+   "titleZh": "英国议会要求未删节 METR 安全报告，此前 Anthropic 删节大部分证据"
+  },
+  {
+   "id": 28,
    "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
    "url": "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign",
    "publishedAt": "2026-11-28T15:09:52.000Z",
@@ -1366,7 +2613,7 @@
      "url": "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign"
     }
    ],
-   "score": 46,
+   "score": 39,
    "pop": 0,
    "comments": 0,
    "lang": "zh",
@@ -1375,258 +2622,7 @@
    "reasonBy": "local"
   },
   {
-   "id": 37,
-   "title": "《不会上路么学上路》休赛期珍贵录像",
-   "url": "https://www.bilibili.com/video/BV1xd1bz4Eb3",
-   "publishedAt": "2026-11-27T19:11:27.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "B站",
-     "url": "https://www.bilibili.com/video/BV1xd1bz4Eb3"
-    }
-   ],
-   "score": 46,
-   "pop": 55314,
-   "comments": 2250,
-   "lang": "zh",
-   "isVideo": true,
-   "reason": "B站 热度 55314",
-   "reasonBy": "local"
-  },
-  {
-   "id": 48,
-   "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
-   "url": "https://news.ycombinator.com/item?id=50685061",
-   "publishedAt": "2026-11-28T19:03:21Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50685061"
-    }
-   ],
-   "score": 46,
-   "pop": 18,
-   "comments": 25,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Hacker News 热度 18",
-   "reasonBy": "local",
-   "titleZh": "Tell HN：别用AI写评论，否则会被自动删除"
-  },
-  {
-   "id": 53,
-   "title": "China Has Matched Anthropic in Cybersecurity, Resetting AI Race",
-   "url": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
-   "publishedAt": "2026-11-28T18:35:21Z",
-   "category": "动态",
-   "tags": [
-    "Anthropic"
-   ],
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2"
-    }
-   ],
-   "score": 46,
-   "pop": 7,
-   "comments": 2,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Hacker News 热度 7",
-   "reasonBy": "local",
-   "titleZh": "中国在网络安全上追平Anthropic，重置AI竞赛"
-  },
-  {
-   "id": 64,
-   "title": "I Burned 2 Weeks And 50 Hours Of Free GPU To Make A Model Worse",
-   "url": "https://dev.to/sumama-jameel/i-burned-2-weeks-and-50-hours-of-free-gpu-to-make-a-model-worse-po0",
-   "publishedAt": "2026-11-28T11:50:43Z",
-   "category": "动态",
-   "tags": [
-    "芯片算力"
-   ],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/sumama-jameel/i-burned-2-weeks-and-50-hours-of-free-gpu-to-make-a-model-worse-po0"
-    }
-   ],
-   "score": 46,
-   "pop": 7,
-   "comments": 2,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 7",
-   "reasonBy": "local",
-   "titleZh": "我烧了两周和50小时免费GPU，只为把模型变差"
-  },
-  {
-   "id": 74,
-   "title": "Schema-Valid Isn't Correct: Parse LLM Output With Pydantic, Then Let Your Domain Refuse It",
-   "url": "https://dev.to/gabrielanhaia/schema-valid-isnt-correct-parse-llm-output-with-pydantic-then-let-your-domain-refuse-it-i1c",
-   "publishedAt": "2026-11-28T16:01:24Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/gabrielanhaia/schema-valid-isnt-correct-parse-llm-output-with-pydantic-then-let-your-domain-refuse-it-i1c"
-    }
-   ],
-   "score": 46,
-   "pop": 3,
-   "comments": 2,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 3",
-   "reasonBy": "local",
-   "titleZh": "Schema合法不等于正确：用Pydantic解析LLM输出再让领域拒绝"
-  },
-  {
-   "id": 7,
-   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-   "publishedAt": "2026-11-28T14:00:00.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-    }
-   ],
-   "score": 45,
-   "pop": 0,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local",
-   "titleZh": "Sakana AI CEO称其自研模型不止关乎日本国家安全"
-  },
-  {
-   "id": 33,
-   "title": "陈丹青对谈刘擎：荒于抵达，精于热爱｜【bilibili课堂7周年特辑-夜航船】",
-   "url": "https://www.bilibili.com/video/BV1BR1uzxE2C",
-   "publishedAt": "2026-11-28T12:59:54.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "B站",
-     "url": "https://www.bilibili.com/video/BV1BR1uzxE2C"
-    }
-   ],
-   "score": 45,
-   "pop": 1851,
-   "comments": 110,
-   "lang": "zh",
-   "isVideo": true,
-   "reason": "B站 热度 1851",
-   "reasonBy": "local"
-  },
-  {
-   "id": 71,
-   "title": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill",
-   "url": "https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0",
-   "publishedAt": "2026-11-28T13:08:40Z",
-   "category": "产品",
-   "tags": [
-    "Anthropic",
-    "Meta",
-    "编码"
-   ],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0"
-    }
-   ],
-   "score": 45,
-   "pop": 4,
-   "comments": 2,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 4",
-   "reasonBy": "local",
-   "titleZh": "用Ollama让Claude Code指向本地模型，独立worktree且无API账单"
-  },
-  {
-   "id": 78,
-   "title": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.",
-   "url": "https://dev.to/gdg/build-a-portfolio-that-opens-doors-and-launch-it-as-a-website-with-ai-2e2a",
-   "publishedAt": "2026-11-28T15:11:06Z",
-   "category": "动态",
-   "tags": [
-    "Google"
-   ],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/gdg/build-a-portfolio-that-opens-doors-and-launch-it-as-a-website-with-ai-2e2a"
-    }
-   ],
-   "score": 45,
-   "pop": 2,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 2",
-   "reasonBy": "local",
-   "titleZh": "打造能打开机会之门的作品集，并用AI把它发布成网站"
-  },
-  {
-   "id": 103,
-   "title": "200亿美元…史上最贵AI自媒体",
-   "url": "https://www.qbitai.com/2026/11/513577.html",
-   "publishedAt": "2026-11-28T14:38:56.000Z",
-   "category": "行业",
-   "tags": [],
-   "sources": [
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513577.html"
-    }
-   ],
-   "score": 45,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 105,
-   "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-   "url": "https://www.qbitai.com/2026/11/513535.html",
-   "publishedAt": "2026-11-28T14:12:50.000Z",
-   "category": "动态",
-   "tags": [
-    "芯片算力",
-    "开源"
-   ],
-   "sources": [
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513535.html"
-    }
-   ],
-   "score": 45,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 13,
+   "id": 18,
    "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
    "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
    "publishedAt": "2026-11-28T11:12:30.000Z",
@@ -1640,170 +2636,33 @@
      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
     }
    ],
-   "score": 44,
+   "score": 38,
    "pop": 0,
    "comments": 0,
    "lang": "en",
    "isVideo": false,
    "reason": "值得关注的动态",
    "reasonBy": "local",
-   "titleZh": "Google DeepMind“人类终极考试”显示顶级AI模型反复运行仍失败于简单日常任务"
+   "titleZh": "DeepMind“人类最后考试”显示顶级 AI 模型重复运行仍失败简单日常任务"
   },
   {
-   "id": 14,
-   "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-   "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-   "publishedAt": "2026-11-28T10:48:18.000Z",
-   "category": "行业",
+   "id": 29,
+   "title": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
+   "url": "https://www.ifanr.com/1696135?utm_source=rss&utm_medium=rss&utm_campaign",
+   "publishedAt": "2026-11-28T00:50:17.000Z",
+   "category": "动态",
    "tags": [
+    "OpenAI",
+    "阿里",
     "机器人"
    ],
    "sources": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"
+     "name": "爱范儿",
+     "url": "https://www.ifanr.com/1696135?utm_source=rss&utm_medium=rss&utm_campaign"
     }
    ],
-   "score": 44,
-   "pop": 0,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local",
-   "titleZh": "机器人初创Embo获1.1亿美元种子轮，为机器人构建世界模型AI"
-  },
-  {
-   "id": 57,
-   "title": "Claude Code wastes millions of tokens for \"Waiting\" notifications",
-   "url": "https://github.com/anthropics/claude-code/issues/105928",
-   "publishedAt": "2026-11-28T15:08:06Z",
-   "category": "动态",
-   "tags": [
-    "Anthropic",
-    "编码"
-   ],
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/anthropics/claude-code/issues/105928"
-    }
-   ],
-   "score": 44,
-   "pop": 5,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Hacker News 热度 5",
-   "reasonBy": "local",
-   "titleZh": "Claude Code因“等待”通知浪费数百万token"
-  },
-  {
-   "id": 58,
-   "title": "Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp",
-   "url": "https://github.com/Ri4dH/ramgod",
-   "publishedAt": "2026-11-28T16:02:11Z",
-   "category": "动态",
-   "tags": [
-    "Meta"
-   ],
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/Ri4dH/ramgod"
-    }
-   ],
-   "score": 44,
-   "pop": 5,
-   "comments": 3,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Hacker News 热度 5",
-   "reasonBy": "local",
-   "titleZh": "Show HN：Ramgod——在8GB Mac上运行大于内存的MoE LLM，快llama.cpp 3-5倍"
-  },
-  {
-   "id": 75,
-   "title": "Sending PDFs to an LLM: Every Page Is Text and an Image, and You Pay for Both",
-   "url": "https://dev.to/grimicorn/sending-pdfs-to-an-llm-every-page-is-text-and-an-image-and-you-pay-for-both-3bfh",
-   "publishedAt": "2026-11-28T11:13:02Z",
-   "category": "技巧",
-   "tags": [],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/grimicorn/sending-pdfs-to-an-llm-every-page-is-text-and-an-image-and-you-pay-for-both-3bfh"
-    }
-   ],
-   "score": 44,
-   "pop": 3,
-   "comments": 2,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 3",
-   "reasonBy": "local",
-   "titleZh": "向LLM发送PDF：每页都是文本加图像，你为两者都付费"
-  },
-  {
-   "id": 89,
-   "title": "智能体走出聊天框：互联互通的两条路与可核验边界",
-   "url": "https://juejin.cn/post/7713184448233242664",
-   "publishedAt": "2026-11-28T12:59:09.000Z",
-   "category": "产品",
-   "tags": [
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7713184448233242664"
-    }
-   ],
-   "score": 44,
-   "pop": 1,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "掘金 热度 1",
-   "reasonBy": "local"
-  },
-  {
-   "id": 92,
-   "title": "让 Agent 别猜：一条禁止手写 SQL 的红线，撑起 23 万次可信取数",
-   "url": "https://juejin.cn/post/7713184448233160744",
-   "publishedAt": "2026-11-28T12:08:35.000Z",
-   "category": "动态",
-   "tags": [
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7713184448233160744"
-    }
-   ],
-   "score": 44,
-   "pop": 1,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "掘金 热度 1",
-   "reasonBy": "local"
-  },
-  {
-   "id": 94,
-   "title": "我用 n8n 给自己搭了套 AI 流水线，先从干掉每天的复制粘贴开始",
-   "url": "https://juejin.cn/post/7712789342612439081",
-   "publishedAt": "2026-11-28T13:05:39.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7712789342612439081"
-    }
-   ],
-   "score": 44,
+   "score": 37,
    "pop": 0,
    "comments": 0,
    "lang": "zh",
@@ -1812,347 +2671,28 @@
    "reasonBy": "local"
   },
   {
-   "id": 106,
-   "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-   "url": "https://www.qbitai.com/2026/11/513507.html",
-   "publishedAt": "2026-11-28T12:53:02.000Z",
-   "category": "动态",
-   "tags": [
-    "xAI"
-   ],
-   "sources": [
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513507.html"
-    }
-   ],
-   "score": 44,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 107,
-   "title": "最新：黎曼猜想证明通过独立验证！",
-   "url": "https://www.qbitai.com/2026/11/513484.html",
-   "publishedAt": "2026-11-28T12:42:37.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "量子位",
-     "url": "https://www.qbitai.com/2026/11/513484.html"
-    }
-   ],
-   "score": 44,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 72,
-   "title": "What serving fleets pay for agent history, and the 620-token prompt that stays flat",
-   "url": "https://dev.to/shalendra_gaur_ecd0567a49/what-serving-fleets-pay-for-agent-history-and-the-620-token-prompt-that-stays-flat-1edo",
-   "publishedAt": "2026-11-28T09:08:22Z",
-   "category": "动态",
-   "tags": [
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/shalendra_gaur_ecd0567a49/what-serving-fleets-pay-for-agent-history-and-the-620-token-prompt-that-stays-flat-1edo"
-    }
-   ],
-   "score": 43,
-   "pop": 3,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 3",
-   "reasonBy": "local",
-   "titleZh": "服务集群为Agent历史付多少钱，以及保持平稳的620 token提示"
-  },
-  {
-   "id": 73,
-   "title": "The best agent finishes 20.6% of long workflows. The benchmark's authors say the missing piece isn't a bigger model.",
-   "url": "https://dev.to/shalendra_gaur_ecd0567a49/the-best-agent-finishes-206-of-long-workflows-the-benchmarks-authors-say-the-missing-piece-no5",
-   "publishedAt": "2026-11-28T08:19:40Z",
-   "category": "动态",
-   "tags": [
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "Dev.to",
-     "url": "https://dev.to/shalendra_gaur_ecd0567a49/the-best-agent-finishes-206-of-long-workflows-the-benchmarks-authors-say-the-missing-piece-no5"
-    }
-   ],
-   "score": 43,
-   "pop": 3,
-   "comments": 4,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Dev.to 热度 3",
-   "reasonBy": "local",
-   "titleZh": "最佳Agent仅完成20.6%长工作流，基准作者称缺的不是更大模型"
-  },
-  {
-   "id": 88,
-   "title": "Agent Harness 也有 benchmark：评分榜与评测工作台现状",
-   "url": "https://juejin.cn/post/7712786049819377664",
-   "publishedAt": "2026-11-28T09:47:35.000Z",
-   "category": "产品",
-   "tags": [
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7712786049819377664"
-    }
-   ],
-   "score": 43,
-   "pop": 1,
-   "comments": 1,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "掘金 热度 1",
-   "reasonBy": "local"
-  },
-  {
-   "id": 115,
-   "title": "十年：谷歌更新 SRE 著作，拥抱 AI 时代",
-   "url": "https://www.infoq.cn/article/vD2gdB9ER7QgjD0W5wds?utm_source=rss&utm_medium=article",
-   "publishedAt": "2026-11-28T11:00:00.000Z",
-   "category": "产品",
-   "tags": [],
-   "sources": [
-    {
-     "name": "InfoQ",
-     "url": "https://www.infoq.cn/article/vD2gdB9ER7QgjD0W5wds?utm_source=rss&utm_medium=article"
-    }
-   ],
-   "score": 43,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 116,
-   "title": "华映资本董事总经理李岩已确认出席 AICon北京，分享AI 落地中值得持续积累的能力",
-   "url": "https://www.infoq.cn/article/SfAOlgtjHYikEQUKrRVT?utm_source=rss&utm_medium=article",
-   "publishedAt": "2026-11-28T10:00:00.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "InfoQ",
-     "url": "https://www.infoq.cn/article/SfAOlgtjHYikEQUKrRVT?utm_source=rss&utm_medium=article"
-    }
-   ],
-   "score": 43,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 36,
-   "title": "假如夜神月捡到的是《复活笔记》03：未曾复活之人 【bilibilionly同人扶持计划】",
-   "url": "https://www.bilibili.com/video/BV1LV1xzbEMt",
-   "publishedAt": "2026-11-27T12:40:14.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "B站",
-     "url": "https://www.bilibili.com/video/BV1LV1xzbEMt"
-    }
-   ],
-   "score": 42,
-   "pop": 24447,
-   "comments": 496,
-   "lang": "zh",
-   "isVideo": true,
-   "reason": "B站 热度 24447",
-   "reasonBy": "local"
-  },
-  {
-   "id": 45,
-   "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-   "url": "https://fleetlayer.ai/",
-   "publishedAt": "2026-11-28T08:37:09Z",
-   "category": "动态",
-   "tags": [
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://fleetlayer.ai/"
-    }
-   ],
-   "score": 42,
-   "pop": 32,
-   "comments": 21,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "Hacker News 热度 32",
-   "reasonBy": "local",
-   "titleZh": "Show HN：Fleetlayer——在多台机器上运行大量AI Agent的框架"
-  },
-  {
-   "id": 117,
-   "title": "谷歌发布新一代 TPU，开发者：真正重要的不是芯片",
-   "url": "https://www.infoq.cn/article/MrxlyksI1KxvEKLuCg5P?utm_source=rss&utm_medium=article",
-   "publishedAt": "2026-11-28T08:00:00.000Z",
-   "category": "动态",
-   "tags": [
-    "芯片算力"
-   ],
-   "sources": [
-    {
-     "name": "InfoQ",
-     "url": "https://www.infoq.cn/article/MrxlyksI1KxvEKLuCg5P?utm_source=rss&utm_medium=article"
-    }
-   ],
-   "score": 42,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 91,
-   "title": "Claude Code 团队是如何做代码审查的",
-   "url": "https://juejin.cn/post/7712880724412137513",
-   "publishedAt": "2026-11-28T02:05:53.000Z",
-   "category": "技巧",
-   "tags": [
-    "Anthropic",
-    "编码"
-   ],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7712880724412137513"
-    }
-   ],
-   "score": 41,
-   "pop": 2,
-   "comments": 1,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "掘金 热度 2",
-   "reasonBy": "local"
-  },
-  {
-   "id": 0,
-   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "url": "https://huggingface.co/blog/video-trainium3",
-   "publishedAt": "2026-11-27T00:00:00.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "HuggingFace 博客",
-     "url": "https://huggingface.co/blog/video-trainium3"
-    }
-   ],
-   "score": 40,
-   "pop": 0,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local",
-   "titleZh": "把Trainium3带上赛道：用LTX-2.5生成视频"
-  },
-  {
-   "id": 16,
-   "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
-   "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
-   "publishedAt": "2026-11-27T18:27:02.000Z",
-   "category": "动态",
-   "tags": [
-    "芯片算力"
-   ],
-   "sources": [
-    {
-     "name": "The Decoder",
-     "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/"
-    }
-   ],
-   "score": 40,
-   "pop": 0,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local",
-   "titleZh": "彭博：被禁的Nvidia Blackwell芯片出现在与Alice Huang有关的上海数据中心"
-  },
-  {
-   "id": 43,
-   "title": "AI解决了黎曼猜想，为什么室温超导还没被AI解决？",
-   "url": "https://www.zhihu.com/question/2107816491156517600",
-   "publishedAt": "2026-11-22T04:43:32.000Z",
+   "id": 42,
+   "title": "AI 是不是让大家智力平权了？",
+   "url": "https://www.zhihu.com/question/2099445636198409200",
+   "publishedAt": "2026-10-30T02:20:45.000Z",
    "category": "动态",
    "tags": [],
    "sources": [
     {
      "name": "知乎热榜",
-     "url": "https://www.zhihu.com/question/2107816491156517600"
+     "url": "https://www.zhihu.com/question/2099445636198409200"
     }
    ],
-   "score": 40,
-   "pop": 1220000,
+   "score": 37,
+   "pop": 1980000,
    "comments": 0,
    "lang": "zh",
    "isVideo": false,
-   "reason": "知乎热榜 热度 1220000",
+   "reason": "知乎热榜 热度 1980000",
    "reasonBy": "local"
   },
   {
-   "id": 1,
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "publishedAt": "2026-11-26T11:37:17.000Z",
-   "category": "模型",
-   "tags": [
-    "Meta"
-   ],
-   "sources": [
-    {
-     "name": "HuggingFace 博客",
-     "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-    }
-   ],
-   "score": 39,
-   "pop": 0,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local",
-   "titleZh": "推出面向AMD Ryzen和Radeon的llama.cpp基准仪表盘"
-  },
-  {
-   "id": 3,
+   "id": 2,
    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
    "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
    "publishedAt": "2026-11-27T14:00:00.000Z",
@@ -2166,155 +2706,17 @@
      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
     }
    ],
-   "score": 39,
+   "score": 36,
    "pop": 0,
    "comments": 0,
    "lang": "en",
    "isVideo": false,
    "reason": "值得关注的动态",
    "reasonBy": "local",
-   "titleZh": "Android的DIY小组件有点“氛围编程”的乐趣"
+   "titleZh": "Android 的 DIY 小部件是种氛围编程乐趣"
   },
   {
-   "id": 17,
-   "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
-   "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-   "publishedAt": "2026-11-27T16:58:56.000Z",
-   "category": "动态",
-   "tags": [
-    "Meta"
-   ],
-   "sources": [
-    {
-     "name": "The Decoder",
-     "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/"
-    }
-   ],
-   "score": 39,
-   "pop": 0,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local",
-   "titleZh": "Meta与AMI Labs三项研究支持LeCun押注JEPA世界模型而非大语言模型"
-  },
-  {
-   "id": 18,
-   "title": "Hackers breached the US Air Force's flagship Cloud One platform, report says",
-   "url": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/",
-   "publishedAt": "2026-11-27T16:06:43.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "The Decoder",
-     "url": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/"
-    }
-   ],
-   "score": 39,
-   "pop": 0,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local",
-   "titleZh": "报道称黑客入侵美国空军旗舰Cloud One平台"
-  },
-  {
-   "id": 19,
-   "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
-   "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-   "publishedAt": "2026-11-27T16:05:23.000Z",
-   "category": "动态",
-   "tags": [
-    "OpenAI",
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "The Decoder",
-     "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/"
-    }
-   ],
-   "score": 39,
-   "pop": 0,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local",
-   "titleZh": "OpenAI正构建“Athena”数据平台以减少AI Agent猜测"
-  },
-  {
-   "id": 87,
-   "title": "没有AI，我根本不知道同事有多苦",
-   "url": "https://juejin.cn/post/7712759106054668324",
-   "publishedAt": "2026-11-27T10:42:54.000Z",
-   "category": "动态",
-   "tags": [
-    "多模态"
-   ],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7712759106054668324"
-    }
-   ],
-   "score": 39,
-   "pop": 10,
-   "comments": 11,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "掘金 热度 10",
-   "reasonBy": "local"
-  },
-  {
-   "id": 118,
-   "title": "股价破发、用户抱怨、创始人套现，Anthropic CEO 深夜回应：我从没想过让 AI 统治人类",
-   "url": "https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&utm_medium=article",
-   "publishedAt": "2026-11-27T19:56:26.000Z",
-   "category": "动态",
-   "tags": [
-    "Anthropic"
-   ],
-   "sources": [
-    {
-     "name": "InfoQ",
-     "url": "https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&utm_medium=article"
-    }
-   ],
-   "score": 39,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 119,
-   "title": "“观测未来大会”前瞻 | AI 时代，可观测性将迎来怎样的进化？",
-   "url": "https://www.infoq.cn/article/deKZOTSuqBy0T3VYMpTE?utm_source=rss&utm_medium=article",
-   "publishedAt": "2026-11-27T18:53:18.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "InfoQ",
-     "url": "https://www.infoq.cn/article/deKZOTSuqBy0T3VYMpTE?utm_source=rss&utm_medium=article"
-    }
-   ],
-   "score": 39,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 28,
+   "id": 30,
    "title": "Agent 上车元年，支付宝造了一个行动座舱",
    "url": "https://www.ifanr.com/1695888?utm_source=rss&utm_medium=rss&utm_campaign",
    "publishedAt": "2026-11-27T10:01:35.000Z",
@@ -2328,292 +2730,16 @@
      "url": "https://www.ifanr.com/1695888?utm_source=rss&utm_medium=rss&utm_campaign"
     }
    ],
-   "score": 38,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 29,
-   "title": "Claude Opus 5.6 做出了史上最牛的 PPT，直接杀死比赛？",
-   "url": "https://www.ifanr.com/1695831?utm_source=rss&utm_medium=rss&utm_campaign",
-   "publishedAt": "2026-11-27T09:06:19.000Z",
-   "category": "动态",
-   "tags": [
-    "Anthropic"
-   ],
-   "sources": [
-    {
-     "name": "爱范儿",
-     "url": "https://www.ifanr.com/1695831?utm_source=rss&utm_medium=rss&utm_campaign"
-    }
-   ],
-   "score": 38,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 96,
-   "title": "大模型蒸馏到底在蒸什么？一篇文章搞懂知识蒸馏概念",
-   "url": "https://juejin.cn/post/7712021656399675407",
-   "publishedAt": "2026-11-26T02:53:42.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7712021656399675407"
-    }
-   ],
-   "score": 38,
-   "pop": 17,
-   "comments": 3,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "掘金 热度 17",
-   "reasonBy": "local"
-  },
-  {
-   "id": 120,
-   "title": "如何让Agent 记得住、查得准、改得对？",
-   "url": "https://www.infoq.cn/article/DUG6LEgK9Vi4sGy6QYTW?utm_source=rss&utm_medium=article",
-   "publishedAt": "2026-11-27T17:25:02.000Z",
-   "category": "技巧",
-   "tags": [
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "InfoQ",
-     "url": "https://www.infoq.cn/article/DUG6LEgK9Vi4sGy6QYTW?utm_source=rss&utm_medium=article"
-    }
-   ],
-   "score": 38,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 122,
-   "title": "给 AI 编码智能体装上知识库，反而更费 Token？JioHotstar 测完六种方案，文件搜索依然能打",
-   "url": "https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h?utm_source=rss&utm_medium=article",
-   "publishedAt": "2026-11-27T15:00:00.000Z",
-   "category": "动态",
-   "tags": [
-    "智能体",
-    "编码"
-   ],
-   "sources": [
-    {
-     "name": "InfoQ",
-     "url": "https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h?utm_source=rss&utm_medium=article"
-    }
-   ],
-   "score": 38,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 123,
-   "title": "DoorDash利用AI智能体将生鲜杂货复购延迟从16秒降至2秒",
-   "url": "https://www.infoq.cn/article/2uDBVKjk3kJXRb6CqQfu?utm_source=rss&utm_medium=article",
-   "publishedAt": "2026-11-27T13:00:00.000Z",
-   "category": "动态",
-   "tags": [
-    "智能体"
-   ],
-   "sources": [
-    {
-     "name": "InfoQ",
-     "url": "https://www.infoq.cn/article/2uDBVKjk3kJXRb6CqQfu?utm_source=rss&utm_medium=article"
-    }
-   ],
-   "score": 38,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 8,
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "publishedAt": "2026-11-26T20:03:54.000Z",
-   "category": "动态",
-   "tags": [
-    "芯片算力"
-   ],
-   "sources": [
-    {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-    }
-   ],
-   "score": 37,
-   "pop": 0,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local",
-   "titleZh": "Nvidia暂停向东南亚发货芯片"
-  },
-  {
-   "id": 9,
-   "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-   "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-   "publishedAt": "2026-11-26T16:00:00.000Z",
-   "category": "动态",
-   "tags": [
-    "Anthropic"
-   ],
-   "sources": [
-    {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
-    }
-   ],
-   "score": 37,
-   "pop": 0,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local",
-   "titleZh": "《侠盗猎车手VI》证明效率并非美德"
-  },
-  {
-   "id": 90,
-   "title": "用 RunningHub 搓了一个Loop Transformer视频，效果不输 Opus 5.5",
-   "url": "https://juejin.cn/post/7712732087627628579",
-   "publishedAt": "2026-11-27T07:06:23.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7712732087627628579"
-    }
-   ],
-   "score": 37,
-   "pop": 2,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "掘金 热度 2",
-   "reasonBy": "local"
-  },
-  {
-   "id": 4,
-   "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-   "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-   "publishedAt": "2026-11-26T09:54:40.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
-    }
-   ],
    "score": 36,
    "pop": 0,
    "comments": 0,
-   "lang": "en",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local",
-   "titleZh": "42州总检察长试图阻止Character.AI出售用户聊天记录"
-  },
-  {
-   "id": 31,
-   "title": "Waiting for a better price on that gift? Use ChatGPT.",
-   "url": "https://www.youtube.com/shorts/asUuxCqj0GE",
-   "publishedAt": "2026-11-24T01:36:38.000Z",
-   "category": "动态",
-   "tags": [
-    "OpenAI"
-   ],
-   "sources": [
-    {
-     "name": "YouTube·OpenAI",
-     "url": "https://www.youtube.com/shorts/asUuxCqj0GE"
-    }
-   ],
-   "score": 36,
-   "pop": 5908,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": true,
-   "reason": "YouTube·OpenAI 热度 5908",
-   "reasonBy": "local",
-   "titleZh": "等礼物降价？用ChatGPT吧"
-  },
-  {
-   "id": 32,
-   "title": "Investigating Linux Vulnerabilities with GPT-6 Cyber",
-   "url": "https://www.youtube.com/shorts/w-ltt0Np2cY",
-   "publishedAt": "2026-11-23T20:03:11.000Z",
-   "category": "动态",
-   "tags": [
-    "OpenAI"
-   ],
-   "sources": [
-    {
-     "name": "YouTube·OpenAI",
-     "url": "https://www.youtube.com/shorts/w-ltt0Np2cY"
-    }
-   ],
-   "score": 36,
-   "pop": 9200,
-   "comments": 0,
-   "lang": "en",
-   "isVideo": true,
-   "reason": "YouTube·OpenAI 热度 9200",
-   "reasonBy": "local",
-   "titleZh": "用GPT-6 Cyber调查Linux漏洞"
-  },
-  {
-   "id": 97,
-   "title": "系统崩了，一屋子人在等 AI 出方案",
-   "url": "https://juejin.cn/post/7711258065815420964",
-   "publishedAt": "2026-11-24T01:02:41.000Z",
-   "category": "动态",
-   "tags": [
-    "Anthropic"
-   ],
-   "sources": [
-    {
-     "name": "掘金",
-     "url": "https://juejin.cn/post/7711258065815420964"
-    }
-   ],
-   "score": 36,
-   "pop": 11,
-   "comments": 5,
    "lang": "zh",
    "isVideo": false,
-   "reason": "掘金 热度 11",
+   "reason": "值得关注的动态",
    "reasonBy": "local"
   },
   {
-   "id": 108,
+   "id": 110,
    "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
    "url": "https://sspai.com/post/116773",
    "publishedAt": "2026-11-26T09:30:00.000Z",
@@ -2628,74 +2754,7 @@
      "url": "https://sspai.com/post/116773"
     }
    ],
-   "score": 35,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 109,
-   "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-   "url": "https://sspai.com/post/119563",
-   "publishedAt": "2026-11-26T07:00:00.000Z",
-   "category": "论文",
-   "tags": [
-    "OpenAI"
-   ],
-   "sources": [
-    {
-     "name": "少数派",
-     "url": "https://sspai.com/post/119563"
-    }
-   ],
-   "score": 35,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 110,
-   "title": "我用AI做了一张两千年的中国历史地图",
-   "url": "https://sspai.com/post/117510",
-   "publishedAt": "2026-11-26T03:13:53.000Z",
-   "category": "动态",
-   "tags": [],
-   "sources": [
-    {
-     "name": "少数派",
-     "url": "https://sspai.com/post/117510"
-    }
-   ],
-   "score": 35,
-   "pop": 0,
-   "comments": 0,
-   "lang": "zh",
-   "isVideo": false,
-   "reason": "值得关注的动态",
-   "reasonBy": "local"
-  },
-  {
-   "id": 111,
-   "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
-   "url": "https://sspai.com/post/119560",
-   "publishedAt": "2026-11-26T00:08:07.000Z",
-   "category": "模型",
-   "tags": [
-    "阿里"
-   ],
-   "sources": [
-    {
-     "name": "少数派",
-     "url": "https://sspai.com/post/119560"
-    }
-   ],
-   "score": 35,
+   "score": 34,
    "pop": 0,
    "comments": 0,
    "lang": "zh",
